@@ -174,9 +174,9 @@
       <div class="g-panel"><h2 class="g-sec">2. Qui est l'attaquant ?</h2><div class="g-body">
         <p class="g-hint" style="margin-bottom:10px">Tirez au dé : le gagnant choisit qui est l'attaquant et qui est le défenseur.</p>${pick("attacker", G.attacker)}</div></div>
       ${G.pack && def != null ? `<div class="g-panel"><h2 class="g-sec">3. Face du plateau</h2><div class="g-body">
+        <p class="g-hint" style="margin-bottom:10px">C'est le défenseur (${pname(def)}) qui choisit.</p>
         <div class="g-two">${Object.entries(packOf(G).faces).map(([k, n]) => `<button class="g-pick" type="button" data-act="face" data-f="${k}" aria-pressed="${G.face === k}">${esc(n)}</button>`).join("")}</div>
-        <button class="g-btn ghost" type="button" data-act="rface">Face aléatoire</button>
-        <p class="g-hint">C'est le défenseur (${pname(def)}) qui choisit.</p></div></div>` : ""}
+        <button class="g-btn ghost" type="button" data-act="rface">Face aléatoire</button></div></div>` : ""}
       <div class="g-panel"><h2 class="g-sec">${G.pack && def != null ? "4" : "3"}. Qui joue en premier au round 1 ?</h2><div class="g-body">
         <p class="g-hint" style="margin-bottom:10px">C'est l'attaquant qui choisit.</p>${pick("first", G.rounds[0].first, 1)}</div></div>
       <p class="g-missing" id="g-missing2" aria-live="polite"></p>
