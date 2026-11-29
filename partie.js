@@ -180,7 +180,18 @@
       <div class="g-panel"><h2 class="g-sec">${G.pack && def != null ? "4" : "3"}. Qui joue en premier au round 1 ?</h2><div class="g-body">
         <p class="g-hint" style="margin-bottom:10px">C'est l'attaquant qui choisit.</p>${pick("first", G.rounds[0].first, 1)}</div></div>
       <p class="g-missing" id="g-missing2" aria-live="polite"></p>
-      ${G.pack ? `<a class="g-btn" href="#pack/${packOf(G).id}/avant">Revoir la séquence de pré-bataille</a>` : ""}`;
+      ${G.pack ? preSeq(packOf(G).id) : ""}`;
+  }
+  // Séquence de pré-bataille du pack choisi, reprise des règles (bloc « ol » qui suit le titre)
+  function preSeq(id){
+    const rp = (window.RULEPACKS || []).find(x => x.id === id);
+    const bl = rp && (rp.groups.find(g => g.id === "avant") || {}).blocks || [];
+    const i = bl.findIndex(b => b.k === "h" && b.x === "Séquence de pré-bataille");
+    const ol = i >= 0 ? bl.slice(i + 1).find(b => b.k === "ol") : null;
+    if (!ol) return `<a class="g-btn" href="#pack/${id}/avant">Revoir la séquence de pré-bataille</a>`;
+    return `<div class="g-panel"><h2 class="g-sec">Séquence de pré-bataille</h2><div class="g-body">
+        <p class="g-hint">Relisez chaque étape avant de commencer.</p>
+        <ol class="g-seq">${ol.x.map(t => `<li>${esc(t)}</li>`).join("")}</ol></div></div>`;
   }
 
   function vRound(r){
