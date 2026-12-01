@@ -53,5 +53,6 @@ window.COMPOS = {
  "troupeau-tzaangors": ["Chamane Tzaangor","10 Tzaangors","3 Tzaangors Éclairés","3 Tzaangors Flambeciel"],
  "volee-ailes-fielleuses": ["Archi-revenant","5 Archers Diaphanes","3 Lanciers Coursefiel","3 Veneurs Revenants"],
  "lapideurs": ["Lance-rochers","1 Lance-rochers","1 Lance-rochers"],
- "meutegriffe-maletincelle": ["Prophète Gris","3 Colosses de Choc","1 Canon à Malefoudre","10 Rats des Clans","10 Rats des Clans"]
+ "meutegriffe-maletincelle": ["Prophète Gris","3 Colosses de Choc","1 Canon à Malefoudre","10 Rats des Clans","10 Rats des Clans"],
+ "griffes-tepok": ["Astromancien Skink","3 Chevaucheurs de Terradon","3 Chevaucheurs d'Entérodactyle","6 Skinks","6 Skinks"]
 };

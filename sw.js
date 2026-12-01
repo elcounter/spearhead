@@ -2,7 +2,7 @@
 // Changer VERSION à chaque mise à jour du site pour forcer le rafraîchissement du cache.
 // ASSETS (app et données, légers) : mis en cache à l'installation. IMAGES : cache séparé et durable, rempli en arrière-plan.
 // Ces deux listes sont régénérées par sync.py.
-const VERSION = "spearcounter-2.18.1";
+const VERSION = "spearcounter-2.19.0";
 const ASSETS = [
   "./",
   "./index.html",
@@ -62,6 +62,7 @@ const ASSETS = [
   "./data/slasher-host.js",
   "./data/compositions.js",
   "./data/meutegriffe-maletincelle.js",
+  "./data/griffes-tepok.js",
   "./data/meutegriffe-rongefestin.js",
   "./data/ogors.js",
   "./data/ost-ecailles-etoiles.js",
