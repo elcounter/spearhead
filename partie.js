@@ -229,7 +229,7 @@
         <div><span class="g-lbl">Fin de son tour : objectifs contrôlés</span><div class="g-chips">${OBJ.map((n, i) => `<button class="g-chip" type="button" data-act="obj" data-p="${p}" data-r="${r}" data-i="${i}" aria-pressed="${!!s[i]}">${n}<span class="v">1</span></button>`).join("")}</div></div>
         ${stepper("tac", p, r, s[3], "Tactiques exécutées")}
         ${stepper("extra", p, r, s[4], "PV des péripéties")}
-        ${(m => m ? `<a class="g-btn g-memo" data-memo="1" href="#${m.id}/phases"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M9 10h6M9 14h6"/></svg><span>Mémo des phases<small>${esc(m.name)}</small></span></a>` : `<p class="g-hint">Choisis une Spearhead dans la préparation pour ouvrir ici son mémo des phases.</p>`)(shMatch(P))}
+        ${(m => m ? `<div class="g-two">${[["phases","Mémo phases"],["memo","Mémo unités"]].map(([k, t]) => `<a class="g-btn g-memo" data-memo="1" href="#${m.id}/${k}" aria-label="${t} : ${esc(m.name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M9 10h6M9 14h6"/></svg><span>${t}</span></a>`).join("")}</div>` : `<p class="g-hint">Choisis une Spearhead dans la préparation pour ouvrir ici ses mémos.</p>`)(shMatch(P))}
         <div class="g-sub"><span>Points ce round</span><b>${roundScore(p, r)} PV</b></div>
       </div></div>`;
     });
@@ -276,11 +276,6 @@
     const showScore = view[0] === "r" || view === "summary" || hv;
     $("g-score").hidden = !showScore;
     if (showScore) { $("g-sn0").textContent = rawName(0); $("g-sn1").textContent = rawName(1); $("g-pts").textContent = total(0) + " - " + total(1); }
-    // Accès direct pendant les rounds : mes phases, les unités de l'adversaire
-    const mm = $("g-memos"), inRound = view[0] === "r" && !hv;
-    mm.hidden = !inRound;
-    if (inRound) mm.innerHTML = [0,1].map(p => { const m = shMatch(G.players[p]), lbl = p === 0 ? "Mémo phases" : "Mémo unités";
-      return m ? `<a data-memo="1" href="#${m.id}/${p === 0 ? "phases" : "memo"}" aria-label="${lbl} : ${esc(m.name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M9 10h6M9 14h6"/></svg>${lbl}</a>` : `<a class="off" aria-hidden="true" tabindex="-1">${lbl}</a>`; }).join("");
     const i = STEPS.indexOf(view);
     $("g-foot").hidden = view === "home" || view === "summary" || hv;
     document.body.classList.toggle("g-has-foot", !$("g-foot").hidden);
