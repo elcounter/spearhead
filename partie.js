@@ -42,8 +42,21 @@
   let G = null, view = "home", histG = null;
   const cur = load(LKEY + "-courante", null);
   if (cur) { G = GAMES.find(g => g.id === cur.id) || null; if (G) view = cur.view || G.view || "setup"; }
-  const remember = () => store(LKEY + "-courante", G && !view.startsWith("hist:") && view !== "home" ? {id:G.id, view} : null);
+  const remember = () => { store(LKEY + "-courante", G && !view.startsWith("hist:") && view !== "home" ? {id:G.id, view} : null); wake(); };
+
+  // ---------- Écran toujours allumé pendant une partie en cours ----------
+  let lock = null;
+  const enCours = () => !!(G && G.status === "live" && !view.startsWith("hist:") && view !== "home");
+  async function wake(){
+    if (!("wakeLock" in navigator)) return;
+    if (enCours() && document.visibilityState === "visible") {
+      if (lock && !lock.released) return;
+      try { lock = await navigator.wakeLock.request("screen"); } catch (e) { lock = null; }
+    } else if (lock) { const l = lock; lock = null; try { await l.release(); } catch (e) {} }
+  }
+  document.addEventListener("visibilitychange", wake);
   const save = () => { if (G) { G.updated = Date.now(); if (!GAMES.includes(G)) GAMES.unshift(G); store(LKEY, GAMES); } remember(); };
+  wake();
   const withG = (g, f) => { const k = G; G = g; try { return f(); } finally { G = k; } };
 
   // ---------- Calculs ----------
