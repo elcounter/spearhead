@@ -3,8 +3,6 @@
   id: "chasse-pillemanes",
   name: "Chasse Pillemânes",
   faction: "Abyssaux Idoneths",
-  cover: "img/chasse-pillemanes/armee.webp",
-  photos: { allopex: "img/chasse-pillemanes/allopex.webp", armee: "img/chasse-pillemanes/armee.webp", "gardes-morrarr-2": "img/chasse-pillemanes/gardes-morrarr-2.webp", "hilotes-namarti": "img/chasse-pillemanes/hilotes-namarti.webp", "scruteur-ames": "img/chasse-pillemanes/scruteur-ames.webp" },
   units: [
     { id: "scruteur-ames", en: "Scruteur d'Âmes Isharann", stats: { M: '6"', S: 5, C: 2, Sv: "5+" },
       weapons: [

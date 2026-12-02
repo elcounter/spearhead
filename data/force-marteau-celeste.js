@@ -3,8 +3,6 @@
   id: "force-marteau-celeste",
   name: "Force Opérationnelle du Marteau Céleste",
   faction: "Magnats Kharadrons",
-  cover: "img/force-marteau-celeste/armee.webp",
-  photos: { "amiral-arkanaute": "img/force-marteau-celeste/amiral-arkanaute.webp", armee: "img/force-marteau-celeste/armee.webp", "compagnie-arkanautes": "img/force-marteau-celeste/compagnie-arkanautes.webp", stratogardes: "img/force-marteau-celeste/stratogardes.webp", "fregate-arkanaute": "img/force-marteau-celeste/fregate-arkanaute.webp" },
   units: [
     { id: "amiral-arkanaute", en: "Amiral Arkanaute", stats: { M: '4"', S: 6, C: 2, Sv: "3+" },
       weapons: [

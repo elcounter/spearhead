@@ -3,8 +3,6 @@
   id: "yndrasta",
   name: "Fer de Lance d'Yndrasta",
   faction: "Éternels de l'Orage",
-  cover: "img/yndrasta/armee.webp",
-  photos: { armee: "img/yndrasta/armee.webp", "char-foudroyeur": "img/yndrasta/char-foudroyeur.webp", vexillor: "img/yndrasta/vexillor.webp", vincitors: "img/yndrasta/vincitors.webp", yndrasta: "img/yndrasta/yndrasta.webp", "annihilators": "img/yndrasta/annihilators.webp" },
   units: [
     {
       id: "yndrasta",

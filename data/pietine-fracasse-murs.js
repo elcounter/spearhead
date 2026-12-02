@@ -14,8 +14,6 @@
     id: "pietine-fracasse-murs",
     name: "Piétine de Fracasse-murs",
     faction: "Fils de Béhémat",
-    cover: "img/pietine-fracasse-murs/armee.webp",
-    photos: { armee: "img/pietine-fracasse-murs/armee.webp", gargant: "img/pietine-fracasse-murs/gargant.webp", "gargant-broyeur": "img/pietine-fracasse-murs/gargant-broyeur.webp" },
     units: [
       { id: "gargant-broyeur", en: "Gargant Broyeur d'Hommes (général, Foule-taureau)", stats: { M: '8"', S: 12, C: 10, Sv: "5+" }, weapons: W(), abilities: AB(), kw: "HÉROS, MONSTRE" },
       { id: "gargant", en: "Gargant Broyeur d'Hommes (×2)", stats: { M: '8"', S: 12, C: 10, Sv: "5+" }, weapons: W(), abilities: [], kw: "MONSTRE, RENFORTS" }

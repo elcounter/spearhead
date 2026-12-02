@@ -3,24 +3,10 @@
  "id": "cite-de-cendre",
  "name": "Cité de Cendre",
  "sub": "Pack de bataille",
- "cover": "img/cite/plateau.webp",
- "imgs": {
-  "campagne": "img/cite/campagne.webp",
-  "decors": "img/cite/decors.webp",
-  "plan": "img/cite/deploiement.webp",
-  "plateau": "img/cite/plateau.webp",
-  "r-barricade": "img/cite/r-barricade.webp",
-  "r-caisse": "img/cite/r-caisse.webp",
-  "r-chausse": "img/cite/r-chausse.webp",
-  "r-egout": "img/cite/r-egout.webp",
-  "r-tonneau": "img/cite/r-tonneau.webp",
-  "reliques": "img/cite/reliques.webp"
- },
  "groups": [
   {
    "id": "avant",
    "en": "Avant la bataille",
-   "img": "plan",
    "blocks": [
     {
      "k": "h",
@@ -77,7 +63,6 @@
   {
    "id": "rounds",
    "en": "Rounds et victoire",
-   "img": "plateau",
    "blocks": [
     {
      "k": "h",
@@ -227,7 +212,6 @@
     {
      "k": "ab",
      "a": {
-      "img": "r-tonneau",
       "c": "hero",
       "t": "Une fois par tour (armée), votre phase des héros",
       "n": "Tonneau de Braisepierre",
@@ -240,7 +224,6 @@
     {
      "k": "ab",
      "a": {
-      "img": "r-caisse",
       "c": "defense",
       "t": "Passif",
       "n": "Caisse d'Aqua Ghyranis",
@@ -252,7 +235,6 @@
     {
      "k": "ab",
      "a": {
-      "img": "r-chausse",
       "c": "fight",
       "t": "Une fois par tour (armée), votre phase de combat",
       "n": "Chausse-trappes d'Ulgu",
@@ -265,7 +247,6 @@
     {
      "k": "ab",
      "a": {
-      "img": "r-barricade",
       "c": "shoot",
       "t": "Passif",
       "n": "Barricade de Fortune",
@@ -277,7 +258,6 @@
     {
      "k": "ab",
      "a": {
-      "img": "r-egout",
       "c": "move",
       "t": "Une fois par tour (armée), votre phase de mouvement",
       "n": "Plaque d'Égout Discrète",

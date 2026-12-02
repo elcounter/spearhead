@@ -3,8 +3,6 @@
  "id": "sifonnes-mauvaise-lune",
  "name": "Sifonnés de la Mauvaise Lune",
  "faction": "Vils du Fielobscur",
- "cover": "img/sifonnes-mauvaise-lune/armee.webp",
- "photos": {"armee": "img/sifonnes-mauvaise-lune/armee.webp", "loufboss": "img/sifonnes-mauvaise-lune/loufboss.webp", "squigaliers": "img/sifonnes-mauvaise-lune/squigaliers.webp", "troggoths": "img/sifonnes-mauvaise-lune/troggoths.webp", "troueurs": "img/sifonnes-mauvaise-lune/troueurs.webp"},
  "units": [
   {
    "id": "loufboss",

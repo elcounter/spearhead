@@ -1,8 +1,8 @@
 // Service worker : fonctionnement hors ligne.
 // Changer VERSION à chaque mise à jour du site pour forcer le rafraîchissement du cache.
 // ASSETS (app et données, légers) : mis en cache à l'installation. IMAGES : cache séparé et durable, rempli en arrière-plan.
-// Ces deux listes sont régénérées par sync.py.
-const VERSION = "spearcounter-2.19.0";
+// Penser à ajouter chaque nouveau fichier de données à ASSETS.
+const VERSION = "spearcounter-2.19.1";
 const ASSETS = [
   "./",
   "./index.html",

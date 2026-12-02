@@ -3,8 +3,6 @@
  "id": "hachebande-saga",
  "name": "Hachebande de Saga",
  "faction": "Pyrotueurs",
- "cover": "img/hachebande-saga/armee.webp",
- "photos": {"armee": "img/hachebande-saga/armee.webp", "belliforgeron": "img/hachebande-saga/belliforgeron.webp", "atregardes": "img/hachebande-saga/atregardes.webp", "vulkites": "img/hachebande-saga/vulkites.webp"},
  "units": [
   {
    "id": "belliforgeron",

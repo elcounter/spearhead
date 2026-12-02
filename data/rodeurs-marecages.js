@@ -3,8 +3,6 @@
  "id": "rodeurs-marecages",
  "name": "Rôdeurs des Marécages",
  "faction": "Clans Guerriers Orruks",
- "cover": "img/rodeurs-marecages/armee.webp",
- "photos": {"armee": "img/rodeurs-marecages/armee.webp", "bosskitu": "img/rodeurs-marecages/bosskitu.webp", "empaleuse": "img/rodeurs-marecages/empaleuse.webp", "nobskur": "img/rodeurs-marecages/nobskur.webp", "eventreurs": "img/rodeurs-marecages/eventreurs.webp", "embrocheurs": "img/rodeurs-marecages/embrocheurs.webp"},
  "units": [
   {
    "id": "bosskitu",

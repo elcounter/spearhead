@@ -3,8 +3,6 @@
  "id": "volee-ailes-fielleuses",
  "name": "Volée d'Ailes Fielleuses",
  "faction": "Sylvaneths",
- "cover": "img/volee-ailes-fielleuses/armee.webp",
- "photos": {"armee": "img/volee-ailes-fielleuses/armee.webp", "archi-revenant": "img/volee-ailes-fielleuses/archi-revenant.webp", "archers-diaphanes": "img/volee-ailes-fielleuses/archers-diaphanes.webp", "lanciers-coursefiel": "img/volee-ailes-fielleuses/lanciers-coursefiel.webp", "veneurs-revenants": "img/volee-ailes-fielleuses/veneurs-revenants.webp"},
  "units": [
   {
    "id": "archi-revenant",

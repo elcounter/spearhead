@@ -3,8 +3,6 @@
   id: "garde-akhelienne-deferlante",
   name: "Garde Akhélienne Déferlante",
   faction: "Abyssaux Idoneths",
-  cover: "img/garde-akhelienne-deferlante/armee.webp",
-  photos: { armee: "img/garde-akhelienne-deferlante/armee.webp", "ecumeurs-namarti": "img/garde-akhelienne-deferlante/ecumeurs-namarti.webp", "gardes-ishlaen": "img/garde-akhelienne-deferlante/gardes-ishlaen.webp", "gardes-morrarr": "img/garde-akhelienne-deferlante/gardes-morrarr.webp", "roi-akhelien": "img/garde-akhelienne-deferlante/roi-akhelien.webp" },
   units: [
     { id: "roi-akhelien", en: "Roi Akhélien", stats: { M: '12"', S: 7, C: 2, Sv: "3+" },
       weapons: [

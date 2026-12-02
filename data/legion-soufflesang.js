@@ -3,8 +3,6 @@
   id: "legion-soufflesang",
   name: "Légion de Soufflesang",
   faction: "Esclaves des Ténèbres",
-  cover: "img/legion-soufflesang/armee.webp",
-  photos: { armee: "img/legion-soufflesang/armee.webp", "char-chaos": "img/legion-soufflesang/char-chaos.webp", "chevaliers-chaos": "img/legion-soufflesang/chevaliers-chaos.webp", "guerriers-chaos": "img/legion-soufflesang/guerriers-chaos.webp", "seigneur-chaos": "img/legion-soufflesang/seigneur-chaos.webp" },
   units: [
     { id: "seigneur-chaos", en: "Seigneur du Chaos", stats: { M: '5"', S: 6, C: 2, Sv: "3+" },
       weapons: [{ n: "Fauchard", range: "Mêlée", a: 5, h: 3, w: 3, r: 1, d: "2", crit: "mortal" }],

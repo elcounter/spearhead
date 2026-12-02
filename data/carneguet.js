@@ -3,8 +3,6 @@
  "id": "carneguet",
  "name": "Carneguet",
  "faction": "Cours de Mangechairs",
- "cover": "img/carneguet/armee.webp",
- "photos": {"armee": "img/carneguet/armee.webp", "sangtinelle": "img/carneguet/sangtinelle.webp", "depeceurs": "img/carneguet/depeceurs.webp", "horreurs-cryptes": "img/carneguet/horreurs-cryptes.webp", "fleaux-cryptes": "img/carneguet/fleaux-cryptes.webp"},
  "units": [
   {
    "id": "sangtinelle",

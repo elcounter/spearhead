@@ -3,8 +3,6 @@
  "id": "beuglement-tyran",
  "name": "Beuglement du Tyran",
  "faction": "Hordegueules Ogors",
- "cover": "img/beuglement-tyran/armee.webp",
- "photos": {"armee": "img/beuglement-tyran/armee.webp", "tyran": "img/beuglement-tyran/tyran.webp", "boute-fer": "img/beuglement-tyran/boute-fer.webp", "crache-plomb": "img/beuglement-tyran/crache-plomb.webp", "gloutons": "img/beuglement-tyran/gloutons.webp", "mornecrocs": "img/beuglement-tyran/mornecrocs.webp"},
  "units": [
   {
    "id": "tyran",

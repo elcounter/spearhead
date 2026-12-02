@@ -3,8 +3,6 @@
  "id": "troupeau-tzaangors",
  "name": "Troupeau de Guerre de Tzaangors",
  "faction": "Disciples de Tzeentch",
- "cover": "img/troupeau-tzaangors/armee.webp",
- "photos": {"armee": "img/troupeau-tzaangors/armee.webp", "chamane-tzaangor": "img/troupeau-tzaangors/chamane-tzaangor.webp", "tzaangors-eclaires": "img/troupeau-tzaangors/tzaangors-eclaires.webp", "tzaangors-flambeciel": "img/troupeau-tzaangors/tzaangors-flambeciel.webp", "tzaangors": "img/troupeau-tzaangors/tzaangors.webp"},
  "units": [
   {
    "id": "chamane-tzaangor",

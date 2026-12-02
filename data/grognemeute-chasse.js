@@ -3,8 +3,6 @@
   id: "grognemeute-chasse",
   name: "Grognemeute de Chasse",
   faction: "Vils du Fielobscur",
-  cover: "img/grognemeute-chasse/armee.webp",
-  photos: { armee: "img/grognemeute-chasse/armee.webp", "cavalerie-grognemeute": "img/grognemeute-chasse/cavalerie-grognemeute.webp", grogneboss: "img/grognemeute-chasse/grogneboss.webp", "suite-vils-leus": "img/grognemeute-chasse/suite-vils-leus.webp", "rouleur-fauchesoleil": "img/grognemeute-chasse/rouleur-fauchesoleil.webp" },
   units: [
     { id: "grogneboss", en: "Grogneboss", stats: { M: '12"', S: 5, C: 2, Sv: "5+" },
       weapons: [

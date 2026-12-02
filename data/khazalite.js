@@ -3,14 +3,6 @@
  "id": "khazalite",
  "name": "Gardes Claniques de Drakkblud",
  "faction": "Forts Khazalites",
- "cover": "img/khazalite/armee.webp",
- "photos": {
-  "armee": "img/khazalite/armee.webp",
-  "boucliers": "img/khazalite/boucliers.webp",
-  "canon": "img/khazalite/canon.webp",
-  "gholems": "img/khazalite/gholems.webp",
-  "hjulda": "img/khazalite/hjulda.webp"
- },
  "units": [
   {
    "id": "hjulda",

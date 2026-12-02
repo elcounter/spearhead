@@ -3,8 +3,6 @@
   id:"hashut",
   name:"Forgeruines de Hashut",
   faction:"Helsmiths of Hashut",
-  cover:"img/hashut/armee.webp",
-  photos:{armee:"img/hashut/armee.webp", bombarde:"img/hashut/bombarde.webp", cohorte:"img/hashut/cohorte.webp", despote:"img/hashut/despote.webp", dominotaure:"img/hashut/dominotaure.webp"},
   units: [
     {id:"despote", en:"Despote de Guerre",
       stats:{M:'4"', S:6, C:2, Sv:"3+"},

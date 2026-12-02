@@ -3,8 +3,6 @@
   id: "defricheurs-grundstok",
   name: "Défricheurs Grundstok",
   faction: "Magnats Kharadrons",
-  cover: "img/defricheurs-grundstok/armee.webp",
-  photos: { armee: "img/defricheurs-grundstok/armee.webp", canonniere: "img/defricheurs-grundstok/canonniere.webp", endringreeurs: "img/defricheurs-grundstok/endringreeurs.webp", foudroyeurs: "img/defricheurs-grundstok/foudroyeurs.webp", "maitre-endrinieur": "img/defricheurs-grundstok/maitre-endrinieur.webp" },
   units: [
     { id: "maitre-endrinieur", en: "Maître-endrinieur avec Dirigeable Dorsal", stats: { M: '12"', S: 8, C: 2, Sv: "3+" },
       weapons: [

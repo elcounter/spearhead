@@ -3,8 +3,6 @@
   id: "bosquet-aigrecorce",
   name: "Bosquet d'Aigrécorce",
   faction: "Sylvaneths",
-  cover: "img/bosquet-aigrecorce/armee.webp",
-  photos: { armee: "img/bosquet-aigrecorce/armee.webp", branchanteresse: "img/bosquet-aigrecorce/branchanteresse.webp", sylviarque: "img/bosquet-aigrecorce/sylviarque.webp", "chasseurs-kurnoth": "img/bosquet-aigrecorce/chasseurs-kurnoth.webp", "sylve-revenants": "img/bosquet-aigrecorce/sylve-revenants.webp" },
   units: [
     { id: "branchanteresse", en: "Branchanteresse", stats: { M: '6"', S: 5, C: 2, Sv: "5+" },
       weapons: [{ n: "Faux de Vert-bois et Âprelarve", range: "Mêlée", a: 3, h: 3, w: 4, r: 1, d: "D3", crit: "none" }],

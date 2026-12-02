@@ -3,8 +3,6 @@
  "id": "cellule-bubonique",
  "name": "Cellule Bubonique",
  "faction": "Putrescents de Nurgle",
- "cover": "img/cellule-bubonique/armee.webp",
- "photos": {"armee": "img/cellule-bubonique/armee.webp", "sorcier-gangreneur": "img/cellule-bubonique/sorcier-gangreneur.webp", "nurglings": "img/cellule-bubonique/nurglings.webp", "bete-nurgle": "img/cellule-bubonique/bete-nurgle.webp", "credo-putrefange": "img/cellule-bubonique/credo-putrefange.webp"},
  "units": [
   {
    "id": "sorcier-gangreneur",

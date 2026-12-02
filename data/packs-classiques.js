@@ -3,13 +3,6 @@
  "id": "feu-et-jade",
  "name": "Le Feu et le Jade",
  "sub": "Pack de bataille",
- "cover": "img/feu-et-jade/bataille.webp",
- "imgs": {
-  "decors": "img/feu-et-jade/decors.webp",
-  "objectifs": "img/feu-et-jade/objectifs.webp",
-  "art": "img/feu-et-jade/art.webp",
-  "bataille": "img/feu-et-jade/bataille.webp"
- },
  "groups": [
   {
    "id": "avant",
@@ -58,7 +51,6 @@
      "x": "4 rounds de bataille."
     }
    ],
-   "img": "bataille"
   },
   {
    "id": "rounds",
@@ -121,7 +113,6 @@
      "x": "Après 4 rounds, le joueur qui a marqué le plus de points de victoire est le vainqueur. En cas d'égalité, la bataille est une égalité."
     }
    ],
-   "img": "art"
   },
   {
    "id": "decors",
@@ -187,7 +178,6 @@
      }
     }
    ],
-   "img": "decors"
   },
   {
    "id": "objectifs",
@@ -228,7 +218,6 @@
      }
     }
    ],
-   "img": "objectifs"
   }
  ]
 });
@@ -236,13 +225,6 @@
  "id": "sable-et-os",
  "name": "Le Sable et l'Os",
  "sub": "Pack de bataille",
- "cover": "img/sable-et-os/bataille.webp",
- "imgs": {
-  "art": "img/sable-et-os/art.webp",
-  "decors": "img/sable-et-os/decors.webp",
-  "objectifs": "img/sable-et-os/objectifs.webp",
-  "bataille": "img/sable-et-os/bataille.webp"
- },
  "groups": [
   {
    "id": "avant",
@@ -291,7 +273,6 @@
      "x": "4 rounds de bataille."
     }
    ],
-   "img": "bataille"
   },
   {
    "id": "rounds",
@@ -354,7 +335,6 @@
      "x": "Après 4 rounds, le joueur qui a marqué le plus de points de victoire est le vainqueur. En cas d'égalité, la bataille est une égalité."
     }
    ],
-   "img": "art"
   },
   {
    "id": "decors",
@@ -470,7 +450,6 @@
      }
     }
    ],
-   "img": "decors"
   },
   {
    "id": "objectifs",
@@ -511,7 +490,6 @@
      }
     }
    ],
-   "img": "objectifs"
   }
  ]
 });
@@ -519,13 +497,6 @@
  "id": "double",
  "name": "Fer de Lance en Double",
  "sub": "2 contre 2",
- "cover": "img/double/bataille.webp",
- "imgs": {
-  "bataille": "img/double/bataille.webp",
-  "gauche": "img/double/bataille-gauche.webp",
-  "droite": "img/double/bataille-droite.webp",
-  "plateaux": "img/double/deux-plateaux.webp"
- },
  "groups": [
   {
    "id": "avant",
@@ -577,7 +548,6 @@
      "x": "4 rounds de bataille."
     }
    ],
-   "img": "bataille"
   },
   {
    "id": "cartes",
@@ -622,7 +592,6 @@
      ]
     }
    ],
-   "img": "plateaux"
   },
   {
    "id": "regles",
@@ -685,7 +654,6 @@
      "x": "Si l'équipe qui a joué en second au round précédent gagne le jet de priorité et décide de jouer en premier, elle prend l'initiative. Elle ne pioche alors pas de carte de tactique de bataille à ce round, sauf si elle est l'outsider et que l'écart de points de victoire entre les deux équipes est de 5 ou plus."
     }
    ],
-   "img": "gauche"
   },
   {
    "id": "victoire",
@@ -717,7 +685,6 @@
      "x": "L'équipe qui a le plus de points de victoire à la fin de la bataille est la gagnante. Si les deux équipes en ont autant, la bataille est une égalité."
     }
    ],
-   "img": "droite"
   }
  ]
 });

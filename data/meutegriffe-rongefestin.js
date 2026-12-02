@@ -3,8 +3,6 @@
   id: "meutegriffe-rongefestin",
   name: "Meutegriffe Rongefestin",
   faction: "Skavens",
-  cover: "img/meutegriffe-rongefestin/armee.webp",
-  photos: { armee: "img/meutegriffe-rongefestin/armee.webp", griffarque: "img/meutegriffe-rongefestin/griffarque.webp", "prophete-gris": "img/meutegriffe-rongefestin/prophete-gris.webp", "rats-clans": "img/meutegriffe-rongefestin/rats-clans.webp", "ingenieur": "img/meutegriffe-rongefestin/ingenieur.webp", "rats-ogors": "img/meutegriffe-rongefestin/rats-ogors.webp" },
   units: [
     { id: "griffarque", en: "Griffarque sur Ronge-bête", stats: { M: '9"', S: 7, C: 2, Sv: "4+", W: "6+" },
       weapons: [

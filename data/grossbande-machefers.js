@@ -3,8 +3,6 @@
   id: "grossbande-machefers",
   name: "Gross'bande de Mâchefers",
   faction: "Clans Guerriers Orruks",
-  cover: "img/grossbande-machefers/armee.webp",
-  photos: { armee: "img/grossbande-machefers/armee.webp", brutes: "img/grossbande-machefers/brutes.webp", durboyz: "img/grossbande-machefers/durboyz.webp", megaboss: "img/grossbande-machefers/megaboss.webp", "rageux-brutes": "img/grossbande-machefers/rageux-brutes.webp" },
   units: [
     { id: "megaboss", en: "Mégaboss", stats: { M: '4"', S: 8, C: 2, Sv: "3+" },
       weapons: [{ n: "Kikoup' de Boss", range: "Mêlée", a: 8, h: 4, w: 2, r: 1, d: "2", crit: "none" }],

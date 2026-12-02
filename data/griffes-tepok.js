@@ -3,8 +3,6 @@
  "id": "griffes-tepok",
  "name": "Griffes de Tepok",
  "faction": "Séraphons",
- "cover": "img/griffes-tepok/armee.webp",
- "photos": {"armee": "img/griffes-tepok/armee.webp", "astromancien-skink": "img/griffes-tepok/astromancien-skink.webp", "chevaucheurs-terradons": "img/griffes-tepok/chevaucheurs-terradons.webp", "chevaucheurs-enterodactyles": "img/griffes-tepok/chevaucheurs-enterodactyles.webp", "skinks": "img/griffes-tepok/skinks.webp"},
  "units": [
   {
    "id": "astromancien-skink",

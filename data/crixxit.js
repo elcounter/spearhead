@@ -3,14 +3,6 @@
  "id": "crixxit",
  "name": "Meute-meurtrière de Crixxit",
  "faction": "Skavens",
- "cover": "img/crixxit/armee.webp",
- "photos": {
-  "crixxit": "img/crixxit/crixxit.webp",
-  "maitremort": "img/crixxit/maitremort.webp",
-  "egouts": "img/crixxit/egouts.webp",
-  "nocturnes": "img/crixxit/nocturnes.webp",
-  "armee": "img/crixxit/armee.webp"
- },
  "units": [
   {
    "id": "crixxit",

@@ -3,8 +3,6 @@
  "id": "lapideurs",
  "name": "Lapideurs",
  "faction": "Fils de Béhémat",
- "cover": "img/lapideurs/armee.webp",
- "photos": {"armee": "img/lapideurs/armee.webp", "lance-rochers": "img/lapideurs/lance-rochers.webp"},
  "units": [
   {
    "id": "lance-rochers",

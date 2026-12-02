@@ -3,8 +3,6 @@
  "id": "lames-songe-criard",
  "name": "Lames du Songe Criard",
  "faction": "Hédonites de Slaanesh",
- "cover": "img/lames-songe-criard/armee.webp",
- "photos": {"armee": "img/lames-songe-criard/armee.webp", "eclatoracle": "img/lames-songe-criard/eclatoracle.webp", "traqueurs-fluidelames": "img/lames-songe-criard/traqueurs-fluidelames.webp", "slaangors": "img/lames-songe-criard/slaangors.webp", "archers-ardillons": "img/lames-songe-criard/archers-ardillons.webp"},
  "units": [
   {
    "id": "eclatoracle",

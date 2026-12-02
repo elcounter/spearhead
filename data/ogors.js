@@ -3,14 +3,6 @@
  "id": "ogors",
  "name": "Maraudeurs Mangeguerres",
  "faction": "Hordegueules Ogors",
- "cover": "img/ogors/armee.webp",
- "photos": {
-  "armee": "img/ogors/armee.webp",
-  "cavalerie": "img/ogors/cavalerie.webp",
-  "gloutons": "img/ogors/gloutons.webp",
-  "tyran": "img/ogors/tyran.webp",
-  "ventres-durs": "img/ogors/ventres-durs.webp"
- },
  "units": [
   {
    "id": "tyran",

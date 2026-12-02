@@ -3,8 +3,6 @@
   id: "peloton-fusilier",
   name: "Peloton Fusilier",
   faction: "Cités de Sigmar",
-  cover: "img/peloton-fusilier/armee.webp",
-  photos: { armee: "img/peloton-fusilier/armee.webp", chasseurs: "img/peloton-fusilier/chasseurs.webp", forgeguerre: "img/peloton-fusilier/forgeguerre.webp", "fusil-major": "img/peloton-fusilier/fusil-major.webp", fusiliers: "img/peloton-fusilier/fusiliers.webp" },
   units: [
     {
       id: "fusil-major",

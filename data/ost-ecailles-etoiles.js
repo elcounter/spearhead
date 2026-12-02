@@ -3,8 +3,6 @@
   id: "ost-ecailles-etoiles",
   name: "Ost d'Écailles des Étoiles",
   faction: "Séraphons",
-  cover: "img/ost-ecailles-etoiles/armee.webp",
-  photos: { armee: "img/ost-ecailles-etoiles/armee.webp", "guerriers-saurus": "img/ost-ecailles-etoiles/guerriers-saurus.webp", kroxigor: "img/ost-ecailles-etoiles/kroxigor.webp", "sang-ancien-carnosaure": "img/ost-ecailles-etoiles/sang-ancien-carnosaure.webp" },
   units: [
     { id: "sang-ancien-carnosaure", en: "Sang-ancien Saurus sur Carnosaure", stats: { M: '10"', S: 14, C: 5, Sv: "4+" },
       weapons: [

@@ -40,7 +40,7 @@ window.COMPOS = {
  "bande-cherche-gueule": ["Boucher","3 Hacheurs","3 Prophétripes","5 Meutegueule d'Engorgeurs"],
  "sentinelles-embergard": ["Jorvan Kreel, Héritier du Kraken (Thexa, la panthère de cendre, est un pion)","1 Forgeprêtre de Mallus","5 Preux des Guildes-Fr.","5 Grenadiers des Guildes-Fr.","5 Grenadiers des Guildes-Fr."],
  "fyrd-magmatique": ["Auric Runefather on Magmadroth","1 Auric Runesmiter","9 Vulkyn Flameseekers (dont 1 Kyndledroth)","5 Auric Hearthguard"],
- "slasher-host": ["Knight of Shrouds","3 Spirit Hosts","2 × 5 Grimghast Reapers","2 × 10 Chainrasps"],
+ "slasher-host": ["Knight of Shrouds","3 Spirit Hosts","5 Grimghast Reapers","5 Grimghast Reapers","10 Chainrasps","10 Chainrasps"],
  "ost-lugubre": ["Scribe Avarieur","1 Rouillarque Putregouille","1 Rouillarque Putregouille","5 Pesticrates Putrides","5 Portepestes","5 Portepestes"],
  "avant-garde-kavalos": ["Suzerain-Kavalos","5 Juchemorts Kavalos","5 Juchemorts Kavalos","8 figurines de Cohorte Tératique"],
  "echelon-collecteur-dime": ["Mortisan Faucheur d'Âmes","10 Gardes Morteks","10 Gardes Morteks","5 Juchemorts Kavalos","1 Moissonneur Gothizzar"],
