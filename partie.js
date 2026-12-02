@@ -276,6 +276,11 @@
     const showScore = view[0] === "r" || view === "summary" || hv;
     $("g-score").hidden = !showScore;
     if (showScore) { $("g-sn0").textContent = rawName(0); $("g-sn1").textContent = rawName(1); $("g-pts").textContent = total(0) + " - " + total(1); }
+    // Accès direct aux mémos des deux joueurs pendant les rounds
+    const mm = $("g-memos"), inRound = view[0] === "r" && !hv;
+    mm.hidden = !inRound;
+    if (inRound) mm.innerHTML = [0,1].map(p => { const m = shMatch(G.players[p]), lbl = p === 0 ? "Mon mémo" : "Mémo adverse";
+      return m ? `<a data-memo="1" href="#${m.id}/phases" aria-label="${lbl} : ${esc(m.name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M9 10h6M9 14h6"/></svg>${lbl}</a>` : `<a class="off" aria-hidden="true" tabindex="-1">${lbl}</a>`; }).join("");
     const i = STEPS.indexOf(view);
     $("g-foot").hidden = view === "home" || view === "summary" || hv;
     document.body.classList.toggle("g-has-foot", !$("g-foot").hidden);
