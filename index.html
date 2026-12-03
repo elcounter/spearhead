@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>SpearCounter</title>
-<link rel="manifest" href="manifest.webmanifest?v=2.21.2">
+<link rel="manifest" href="manifest.webmanifest?v=2.22.0">
 <meta name="theme-color" content="#5a2a17" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#3a1c10" media="(prefers-color-scheme: dark)">
 <script>try { if (localStorage.getItem("sc-theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch (e) {}</script>
@@ -661,6 +661,9 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
   <!-- Collection : suivi de peinture des Spearheads possédées -->
   <section id="view-collection" hidden><div id="coll"></div></section>
 
+  <!-- Recherche de socles (socles.js) -->
+  <section id="view-socles" hidden><div id="socles"></div></section>
+
   <!-- Onglet Spearhead : choix de la Spearhead -->
   <section id="view-home" hidden>
     <p class="home-intro">Choisis ta Spearhead</p><input type="search" id="sh-search" class="sh-search" placeholder="Rechercher une Spearhead ou une faction" autocomplete="off" aria-label="Rechercher une Spearhead ou une faction"><p class="sh-none" id="sh-none" hidden>Aucune Spearhead trouvée.</p><div class="list" id="home"></div>
@@ -697,7 +700,7 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
 <footer class="foot">
   <button type="button" class="sup-link theme-btn" id="theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button>
   <p>© 2026 elcounter. Tous droits réservés.</p>
-  <p>SpearCounter version 2.21.2 · MAJ 03-12-2026</p>
+  <p>SpearCounter version 2.22.0 · MAJ 03-12-2026</p>
   <p>Application non officielle, non affiliée à Games Workshop.</p>
   <p>Spearhead est une marque de Games Workshop Ltd.</p>
 </footer>
@@ -772,6 +775,7 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
 <script src="data/lapideurs.js"></script>
 <script src="data/meutegriffe-maletincelle.js"></script>
 <script src="data/griffes-tepok.js"></script>
+<script src="socles.js"></script>
 <script src="compte.js"></script>
 <script src="partie.js"></script>
 <script>
@@ -805,6 +809,7 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
     ["regles","Règles","Les règles des packs de bataille : Le Feu et le Jade, Le Sable et l'Os, Cité de Cendre, Double.",'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/><path d="M9 7h6"/>'],
     ["spearheads","Factions","Choisis ta Spearhead : mémo des unités, règles d'armée et phases.",'<path d="M12 2l3 7-3 13-3-13z"/><path d="M7 9h10"/>'],
     ["collection","Collection","Suis la peinture de tes Spearheads, unité par unité.",'<path d="M18 3l3 3-9 9-3-3z"/><path d="M9 12l-4 1-2 7 7-2 1-4"/>'],
+    ["socles","Socles","Trouve les unités qui partagent un socle, pour tes proxies.",'<circle cx="8" cy="12" r="5"/><ellipse cx="17.5" cy="12" rx="4.5" ry="7"/>'],
     ["carte","Carte des joueurs","Trouve des joueurs et des clubs près de chez toi.",'<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>'],
     ["partie","Partie","Suis le score de tes parties entre amis, round par round.",'<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.2" fill="currentColor"/><circle cx="15" cy="15" r="1.2" fill="currentColor"/><circle cx="15" cy="9" r="1.2" fill="currentColor"/><circle cx="9" cy="15" r="1.2" fill="currentColor"/>']
   ];
@@ -1184,7 +1189,7 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
   document.addEventListener("click", e => { if (e.target.closest("a[data-memo]")) fromGame = true; });
   function route(){
     const [shId, part, unitId] = location.hash.slice(1).split("/");
-    if (["", "partie", "spearheads", "regles", "pack", "compte", "carte", "confidentialite", "collection"].includes(shId)) fromGame = false;
+    if (["", "partie", "spearheads", "regles", "pack", "compte", "carte", "confidentialite", "collection", "socles"].includes(shId)) fromGame = false;
     $("back-game").hidden = !fromGame;
     document.body.classList.toggle("has-back-game", fromGame);
     if (fromGame) $("back-score").textContent = window.SC_PARTIE.scoreLine ? window.SC_PARTIE.scoreLine() : "";
@@ -1192,6 +1197,7 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
     if (shId === "regles") { show("rules"); return; }
     if (shId === "spearheads") { show("home"); return; }
     if (shId === "collection") { collArm = ""; renderColl(); show("collection"); return; }
+    if (shId === "socles") { if (window.SOCLES) window.SOCLES.render($("socles")); show("socles"); return; }
     if (["compte","carte","confidentialite"].includes(shId)) { show(shId); window.SC_COMPTE.open(shId); return; }
     if (shId === "pack") {
       PK = PACKS.find(x => x.id === part);
@@ -1209,7 +1215,7 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
     show(unit ? "unit" : (["regles","phases"].includes(part) ? part : "memo"), unit);
   }
   function show(view, unit, doc){
-    const ACC = ["compte","carte","confidentialite","collection"];
+    const ACC = ["compte","carte","confidentialite","collection","socles"];
     ["accueil","home","rules","partie","memo","regles","phases","unit","pack","doc"].concat(ACC).forEach(k => { $("view-" + k).hidden = k !== view; });
     $("tabs").hidden = ["accueil","home","rules","partie","unit","pack","doc"].concat(ACC).includes(view);
     $("back").hidden = ["accueil","home","rules","partie"].includes(view);
@@ -1220,7 +1226,7 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
     const top = ["accueil","home","rules"].includes(view);
     if (ACC.includes(view)) {
       $("kicker").textContent = "SpearCounter";
-      $("title").textContent = {compte:"Mon compte", carte:"Carte des joueurs", confidentialite:"Confidentialité", collection:"Collection"}[view];
+      $("title").textContent = {compte:"Mon compte", carte:"Carte des joueurs", confidentialite:"Confidentialité", collection:"Collection", socles:"Socles"}[view];
       ["regles","spearhead","partie"].forEach(k => $("bn-" + k).removeAttribute("aria-current"));
       window.scrollTo(0, 0); return;
     }
@@ -1236,7 +1242,7 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
     const [shId, part, sub] = location.hash.slice(1).split("/");
     if (shId === "partie") return window.SC_PARTIE.back();
     if (shId === "pack") location.hash = sub ? "pack/" + part : "regles";
-    else if (shId === "compte" || shId === "carte" || shId === "collection") location.hash = "";
+    else if (shId === "compte" || shId === "carte" || shId === "collection" || shId === "socles") location.hash = "";
     else if (shId === "confidentialite") location.hash = "compte";
     else location.hash = part === "u" ? shId + "/memo" : "spearheads";
   });
