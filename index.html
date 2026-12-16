@@ -324,6 +324,17 @@ body.has-back-game{padding-bottom:calc(var(--navh) + 48px)}
 .btn-install[hidden]{display:none}
 .btn-install svg,.ficon svg{width:22px;height:22px}
 .feat{display:grid;gap:10px}
+.news{margin:0 0 14px;background:#f7e6bf;border-radius:10px;border-left:5px solid #d08f1f;box-shadow:0 1px 2px rgba(0,0,0,.12);padding:14px 16px;color:var(--ink);font-size:14px;line-height:1.4}
+.news-h{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.news-h .ficon{background:#d08f1f;color:#fff}
+.news-h b{display:block;font:700 18px var(--display);text-transform:uppercase;letter-spacing:.04em}
+.news-h small,.news summary,.news .old small{color:#8a5a12;font-weight:600}
+.news ul{margin:0;padding-left:20px}
+.news details{margin-top:10px}
+.news summary{cursor:pointer;font-size:13px}
+.news .old small{display:block;margin-top:6px}
+html[data-theme="dark"] .news{background:#2f291c}
+html[data-theme="dark"] .news-h small,html[data-theme="dark"] .news summary,html[data-theme="dark"] .news .old small{color:#e9c96b}
 .fcard{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:10px;padding:14px 16px;color:var(--ink);text-decoration:none;box-shadow:0 1px 2px rgba(0,0,0,.12);border-left:5px solid var(--bar);font-size:14px;line-height:1.35}
 .fcard b{font:700 16px var(--body)}
 .fcard:hover{background:#faf7f2}
@@ -700,7 +711,7 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
 <footer class="foot">
   <button type="button" class="sup-link theme-btn" id="theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button>
   <p>© 2026 elcounter. Tous droits réservés.</p>
-  <p>SpearCounter version 2.23.1 · MAJ 07-12-2026</p>
+  <p>SpearCounter version 2.24.0 · MAJ 16-12-2026</p>
   <p>Application non officielle, non affiliée à Games Workshop.</p>
   <p>Spearhead est une marque de Games Workshop Ltd.</p>
 </footer>
@@ -817,10 +828,28 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
     ["mailto:warcounter@proton.me?subject=%5BSpearCounter%5D%20Retour","Signaler un bug / Suggestion","Envoie un e-mail pour faire remonter un souci ou une idée.",'<path d="M4 4h16v16H4z"/><path d="M4 8l8 5 8-5"/>']
   ];
   const card = ([href, n, d, svg]) => `<a class="fcard" href="${href.startsWith("mailto:") || href.startsWith("#") ? href : "#" + href}"><span class="ficon">${I(svg)}</span><span><b>${n}</b><br>${d}</span></a>`;
+  // Nouveautés : ajouter une entrée en tête à chaque mise à jour
+  const NEWS = [
+    {d:"16-12-2026", v:"2.24.0", x:["Ajout de cette section Nouveautés sur l'accueil.","Dernières Spearheads ajoutées : Griffes de Tepok (Séraphons), Magmic Fyrd (Forts Khazalites), Sentinels of Embergard (Cités de Sigmar), Slasher Host (Hantenuits) et Bande de Cherche-Gueule (Hordegueules Ogors)."]},
+    {d:"03-12-2026", v:"2.22.0", x:["Recherche de socles pour tes proxies, toutes factions."]},
+    {d:"02-12-2026", v:"2.21.0", x:["Partie : accès direct au mémo des phases et au mémo des unités des deux joueurs.","Partie : l'écran reste allumé pendant une partie en cours."]},
+    {d:"01-12-2026", v:"2.19.0", x:["Nouvelle Spearhead Séraphons : Griffes de Tepok."]},
+    {d:"23-11-2026", v:"2.13.12", x:["Nouvelle Spearhead Forts Khazalites : Magmic Fyrd.","Nouvelle Spearhead Cités de Sigmar : Sentinels of Embergard.","Nouvelle Spearhead Hantenuits : Slasher Host."]},
+    {d:"22-11-2026", v:"2.13.10", x:["Nouvelle Spearhead Hordegueules Ogors : Bande de Cherche-Gueule."]}
+  ];
+  const newsList = x => `<ul>${x.map(t => `<li>${esc(t)}</li>`).join("")}</ul>`;
+  const newsHtml = () => {
+    if (!NEWS.length) return "";
+    const [n, ...old] = NEWS;
+    return `<section class="news" aria-label="Nouveautés"><div class="news-h"><span class="ficon">${I('<path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/>')}</span><span><b>Nouveautés</b><small>MAJ du ${n.d} · version ${n.v}</small></span></div>
+      ${newsList(n.x)}
+      ${old.length ? `<details><summary>Mises à jour précédentes</summary><div class="old">${old.map(o => `<small>MAJ du ${o.d} · version ${o.v}</small>${newsList(o.x)}`).join("")}</div></details>` : ""}</section>`;
+  };
   $("accueil").innerHTML = `<div class="welcome">
       <h2>Bienvenue sur SpearCounter</h2><p>Ton compagnon pour Spearhead.</p></div>
     <a class="btn-install" href="#compte">${I('<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>')}<span>${window.SC_COMPTE && window.SC_COMPTE.connected ? "Mon compte" : "Créer mon compte"}</span></a>
     ${STANDALONE ? "" : `<button class="btn-install" type="button" id="home-install">${I('<path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 19h14"/>')}<span>Installer l'app</span></button>`}
+    ${newsHtml()}
     <div class="feat">${FEATURES.map(card).join("")}</div>
     <div class="home-extra">
       <div class="feat">${EXTRA.map(card).join("")}</div>
