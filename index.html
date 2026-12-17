@@ -324,17 +324,21 @@ body.has-back-game{padding-bottom:calc(var(--navh) + 48px)}
 .btn-install[hidden]{display:none}
 .btn-install svg,.ficon svg{width:22px;height:22px}
 .feat{display:grid;gap:10px}
-.news{margin:0 0 14px;background:#f7e6bf;border-radius:10px;border-left:5px solid #d08f1f;box-shadow:0 1px 2px rgba(0,0,0,.12);padding:14px 16px;color:var(--ink);font-size:14px;line-height:1.4}
-.news-h{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.news-ov{position:fixed;inset:0;z-index:1000;background:rgba(20,16,12,.55);display:flex;align-items:center;justify-content:center;padding:20px}
+.news{position:relative;width:100%;max-width:460px;max-height:85vh;overflow:auto;background:#f7e6bf;border-radius:12px;border-left:5px solid #d08f1f;box-shadow:0 8px 28px rgba(0,0,0,.35);padding:16px 18px;color:var(--ink);font-size:14px;line-height:1.4}
+.news-x{position:absolute;top:8px;right:8px;width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:#8a5a12;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.news-x svg{width:22px;height:22px}
+.news-h{display:flex;align-items:center;gap:12px;margin:0 32px 8px 0}
 .news-h .ficon{background:#d08f1f;color:#fff}
 .news-h b{display:block;font:700 18px var(--display);text-transform:uppercase;letter-spacing:.04em}
-.news-h small,.news summary,.news .old small{color:#8a5a12;font-weight:600}
+.news-h small{color:#8a5a12;font-weight:600}
 .news ul{margin:0;padding-left:20px}
-.news details{margin-top:10px}
-.news summary{cursor:pointer;font-size:13px}
-.news .old small{display:block;margin-top:6px}
-html[data-theme="dark"] .news{background:#2f291c}
-html[data-theme="dark"] .news-h small,html[data-theme="dark"] .news summary,html[data-theme="dark"] .news .old small{color:#e9c96b}
+.majs{margin:14px 0 0;background:#f7e6bf;border-radius:10px;border-left:5px solid #d08f1f;box-shadow:0 1px 2px rgba(0,0,0,.12);padding:12px 16px;color:var(--ink);font-size:14px;line-height:1.4}
+.majs summary{cursor:pointer;font:700 16px var(--display);text-transform:uppercase;letter-spacing:.04em}
+.majs small{display:block;font-weight:600;color:#8a5a12;margin-top:10px}
+.majs ul{margin:2px 0 0;padding-left:20px}
+html[data-theme="dark"] .news,html[data-theme="dark"] .majs{background:#2f291c}
+html[data-theme="dark"] .news-h small,html[data-theme="dark"] .news-x,html[data-theme="dark"] .majs small{color:#e9c96b}
 .fcard{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:10px;padding:14px 16px;color:var(--ink);text-decoration:none;box-shadow:0 1px 2px rgba(0,0,0,.12);border-left:5px solid var(--bar);font-size:14px;line-height:1.35}
 .fcard b{font:700 16px var(--body)}
 .fcard:hover{background:#faf7f2}
@@ -711,7 +715,7 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
 <footer class="foot">
   <button type="button" class="sup-link theme-btn" id="theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button>
   <p>© 2026 elcounter. Tous droits réservés.</p>
-  <p>SpearCounter version 2.24.5 · MAJ 17-12-2026</p>
+  <p>SpearCounter version 2.25.0 · MAJ 17-12-2026</p>
   <p>Application non officielle, non affiliée à Games Workshop.</p>
   <p>Spearhead est une marque de Games Workshop Ltd.</p>
 </footer>
@@ -838,19 +842,24 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
     {d:"22-11-2026", v:"2.13.10", x:["Nouvelle Spearhead Hordegueules Ogors : Bande de Cherche-Gueule."]}
   ];
   const newsList = x => `<ul>${x.map(t => `<li>${esc(t)}</li>`).join("")}</ul>`;
-  const newsHtml = () => {
-    if (!NEWS.length) return "";
-    const [n, ...old] = NEWS;
-    return `<section class="news" aria-label="Nouveautés"><div class="news-h"><span class="ficon">${I('<path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/>')}</span><span><b>Nouveautés</b><small>MAJ du ${n.d} · version ${n.v}</small></span></div>
-      ${newsList(n.x)}
-      ${old.length ? `<details><summary>Mises à jour précédentes</summary><div class="old">${old.map(o => `<small>MAJ du ${o.d} · version ${o.v}</small>${newsList(o.x)}`).join("")}</div></details>` : ""}</section>`;
-  };
+  const NEWS_SEEN = "sc-news-seen";
+  const majsHtml = () => NEWS.length ? `<details class="majs"><summary>Mises à jour</summary>${NEWS.map(o => `<small>MAJ du ${o.d} · version ${o.v}</small>${newsList(o.x)}`).join("")}</details>` : "";
+  (function newsPopup(){
+    const n = NEWS[0]; if (!n) return;
+    try { if (localStorage.getItem(NEWS_SEEN) === n.v) return; } catch(e) {}
+    const ov = document.createElement("div");
+    ov.className = "news-ov";
+    ov.innerHTML = `<section class="news" role="dialog" aria-modal="true" aria-label="Nouveautés"><button type="button" class="news-x" aria-label="Fermer">${I('<path d="M6 6l12 12M18 6L6 18"/>')}</button><div class="news-h"><span class="ficon">${I('<path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/>')}</span><span><b>Nouveautés</b><small>MAJ du ${n.d} · version ${n.v}</small></span></div>${newsList(n.x)}</section>`;
+    const close = () => { ov.remove(); try { localStorage.setItem(NEWS_SEEN, n.v); } catch(e) {} };
+    ov.addEventListener("click", e => { if (e.target === ov || e.target.closest(".news-x")) close(); });
+    document.body.appendChild(ov);
+  })();
   $("accueil").innerHTML = `<div class="welcome">
       <h2>Bienvenue sur SpearCounter</h2><p>Ton compagnon pour Spearhead.</p></div>
     <a class="btn-install" href="#compte">${I('<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>')}<span>${window.SC_COMPTE && window.SC_COMPTE.connected ? "Mon compte" : "Créer mon compte"}</span></a>
     ${STANDALONE ? "" : `<button class="btn-install" type="button" id="home-install">${I('<path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 19h14"/>')}<span>Installer l'app</span></button>`}
-    ${newsHtml()}
     <div class="feat">${FEATURES.map(card).join("")}</div>
+    ${majsHtml()}
     <div class="home-extra">
       <div class="feat">${EXTRA.map(card).join("")}</div>
       <a class="btn-warcounter" href="https://elcounter.github.io/warcounter/" target="_blank" rel="noopener">
