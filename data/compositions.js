@@ -39,7 +39,7 @@ window.COMPOS = {
  "mangeferraille": ["Trappeurs avec 3 pions de Gnoblar, 1 pion de Croc de Givre et 1 pion de Piège","2 Ventres-durs","2 Ventres-durs","4 Ventres-durs","12 Gnoblars","1 Lance-ferraille Gnoblar","*Note du Concepteur : Le pion de Piège de cette unité n'a aucun effet, sauf si vous donnez l'optimisation « Vilain Piège » à votre général."],
  "bande-cherche-gueule": ["Boucher","3 Hacheurs","3 Prophétripes","5 Meutegueule d'Engorgeurs"],
  "sentinelles-embergard": ["Jorvan Kreel, Héritier du Kraken (Thexa, la panthère de cendre, est un pion)","1 Forgeprêtre de Mallus","5 Preux des Guildes-Fr.","5 Grenadiers des Guildes-Fr.","5 Grenadiers des Guildes-Fr."],
- "fyrd-magmatique": ["Auric Runefather on Magmadroth","1 Auric Runesmiter","9 Vulkyn Flameseekers (dont 1 Kyndledroth)","5 Auric Hearthguard"],
+ "fyrd-magmatique": ["Père des Runes Aurique sur Magmadroth","Frapperune Aurique","9 Traqueflammes Vulkyns","5 Âtregardes Auriques"],
  "slasher-host": ["Knight of Shrouds","3 Spirit Hosts","5 Grimghast Reapers","5 Grimghast Reapers","10 Chainrasps","10 Chainrasps"],
  "ost-lugubre": ["Scribe Avarieur","1 Rouillarque Putregouille","1 Rouillarque Putregouille","5 Pesticrates Putrides","5 Portepestes","5 Portepestes"],
  "avant-garde-kavalos": ["Suzerain-Kavalos","5 Juchemorts Kavalos","5 Juchemorts Kavalos","8 figurines de Cohorte Tératique"],

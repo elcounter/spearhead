@@ -1,33 +1,33 @@
-// Spearhead : Forts Khazalites – Magmic Fyrd
+// Spearhead : Forts Khazalites – Fyrd Magmatique
 (window.SPEARHEADS = window.SPEARHEADS || []).push({
  "id": "fyrd-magmatique",
- "name": "Magmic Fyrd",
+ "name": "Fyrd Magmatique",
  "faction": "Forts Khazalites",
  "units": [
   {
    "id": "runefather",
-   "en": "Auric Runefather on Magmadroth",
+   "en": "Père des Runes Aurique sur Magmadroth",
    "stats": {"M": "10\"", "S": 14, "C": 5, "Sv": "4+"},
    "weapons": [
-    {"n": "Roaring Fyrestream", "range": "10\"", "a": 4, "h": 3, "w": 3, "r": 1, "d": "D3", "crit": "none", "extra": ["Compagnon"]},
-    {"n": "Latchkey Grandaxe", "range": "Mêlée", "a": 4, "h": 3, "w": 3, "r": 2, "d": "3", "crit": "none"},
-    {"n": "Magmadroth's Maw, Claws and Horns", "range": "Mêlée", "a": 6, "h": 4, "w": 2, "r": 2, "d": "3", "crit": "none", "extra": ["Compagnon"]}
+    {"n": "Torrent de Feu Rugissant", "range": "10\"", "a": 4, "h": 3, "w": 3, "r": 1, "d": "D3", "crit": "none", "extra": ["Compagnon"]},
+    {"n": "Grande Clef-merlin", "range": "Mêlée", "a": 4, "h": 3, "w": 3, "r": 2, "d": "3", "crit": "none"},
+    {"n": "Gueule, Griffes et Cornes de Magmadroth", "range": "Mêlée", "a": 6, "h": 4, "w": 2, "r": 2, "d": "3", "crit": "none", "extra": ["Compagnon"]}
    ],
    "abilities": [
     {
      "c": "passive",
      "t": "Passif",
-     "n": "Volcanic Blood",
+     "n": "Sang Volcanique",
      "x": [
-      "Effet : Soustrayez 1 au score de contrôle des unités ennemies en mêlée avec cette unité."
+      "Effet : Soustrayez 1 aux scores de contrôle des unités ennemies tant qu'elles sont en mêlée avec cette unité."
      ]
     },
     {
      "c": "passive",
      "t": "Passif",
-     "n": "Battle Damaged",
+     "n": "Stigmates de Guerre",
      "x": [
-      "Effet : Tant que cette unité a 10 points de dégâts ou plus, la caractéristique d'Attaques de ses Magmadroth's Maw, Claws and Horns est de 4 au lieu de 6."
+      "Effet : Tant que cette unité a 10 dégâts ou plus, la caractéristique d'Attaques de ses Gueule, Griffes et Cornes de Magmadroth est 4."
      ]
     }
    ],
@@ -35,19 +35,19 @@
   },
   {
    "id": "runesmiter",
-   "en": "Auric Runesmiter",
+   "en": "Frapperune Aurique",
    "stats": {"M": "4\"", "S": 5, "C": 2, "Sv": "5+"},
    "weapons": [
-    {"n": "Latch-axe", "range": "Mêlée", "a": 4, "h": 3, "w": 3, "r": 1, "d": "2", "crit": "none"}
+    {"n": "Clef-merlin", "range": "Mêlée", "a": 4, "h": 3, "w": 3, "r": 1, "d": "2", "crit": "none"}
    ],
    "abilities": [
     {
      "c": "hero",
      "t": "Votre Phase des Héros",
-     "n": "Awaken the Runes",
+     "n": "Éveiller les Runes",
      "x": [
-      "Annonce : Choisissez comme cible une unité amie visible et entièrement à 12\" de cette unité, puis faites un jet de psalmodie de D6.",
-      "Effet : Sur 3+, soustrayez 1 aux jets de blessure des attaques de mêlée qui ciblent la cible jusqu'au début de votre prochain tour."
+      "Annonce : Choisissez comme cible une unité amie visible et entièrement à 12\" de ce HÉROS, puis faites un jet de récitation d'un D6.",
+      "Effet : Sur 3+, soustrayez 1 aux jets de blessure pour les attaques de mêlée qui ciblent cette unité amie jusqu'au début de votre prochain tour."
      ]
     }
    ],
@@ -55,20 +55,20 @@
   },
   {
    "id": "flameseekers",
-   "en": "Vulkyn Flameseekers (8 + 1 Kyndledroth)",
+   "en": "Traqueflammes Vulkyns (8 + 1 Basaldroth)",
    "stats": {"M": "4\"", "S": 2, "C": 1, "Sv": "5+"},
    "weapons": [
-    {"n": "Vulkyn Weapons", "range": "Mêlée", "a": 3, "h": 3, "w": 3, "r": 1, "d": "1", "crit": "none"},
-    {"n": "Kyndledroth's Fangs", "range": "Mêlée", "a": 1, "h": 3, "w": 3, "r": 0, "d": "2", "crit": "none", "extra": ["Compagnon"]}
+    {"n": "Armes de Vulkyn", "range": "Mêlée", "a": 3, "h": 3, "w": 3, "r": 1, "d": "1", "crit": "none"},
+    {"n": "Crocs de Basaldroth", "range": "Mêlée", "a": 1, "h": 3, "w": 3, "r": 0, "d": "2", "crit": "none", "extra": ["Compagnon"]}
    ],
    "abilities": [
     {
      "c": "fight",
      "t": "N'importe Quelle Phase de Mêlée",
-     "n": "Confounded Beast!",
+     "n": "Maudite Bête !",
      "x": [
-      "Annonce : Le Kyndledroth de cette unité doit être en vie. Choisissez comme cible une unité ennemie en mêlée avec cette unité.",
-      "Effet : Jetez un dé. Sur 3+, soustrayez 1 aux jets de touche des attaques de mêlée de la cible pour le restant du tour."
+      "Annonce : Si cette unité a un Basaldroth, choisissez comme cible une unité ennemie qui est en mêlée avec elle.",
+      "Effet : Jetez un dé. Sur 3+, soustrayez 1 aux jets de touche pour les attaques de mêlée de la cible pour le restant du tour."
      ]
     }
    ],
@@ -76,29 +76,29 @@
   },
   {
    "id": "hearthguard",
-   "en": "Auric Hearthguard",
+   "en": "Âtregardes Auriques",
    "stats": {"M": "4\"", "S": 2, "C": 1, "Sv": "6+"},
    "weapons": [
-    {"n": "Magmapike", "range": "12\"", "a": 2, "h": 4, "w": 3, "r": 1, "d": "1", "crit": "none"},
-    {"n": "Magmapike", "range": "Mêlée", "a": 1, "h": 3, "w": 3, "r": 1, "d": "1", "crit": "none"}
+    {"n": "Magmapique", "range": "12\"", "a": 2, "h": 4, "w": 3, "r": 1, "d": "1", "crit": "none"},
+    {"n": "Magmapique", "range": "Mêlée", "a": 1, "h": 3, "w": 3, "r": 1, "d": "1", "crit": "none"}
    ],
    "abilities": [
     {
      "c": "shoot",
      "t": "Votre Phase de Tir",
-     "n": "Molten Rock Bolts",
+     "n": "Pierres en Fusion",
      "x": [
-      "Annonce : Choisissez comme cible une unité ennemie à laquelle des points de dégâts ont été attribués par les attaques de tir de cette unité à ce tour.",
+      "Annonce : Choisissez comme cible une unité ennemie à laquelle un ou plusieurs dégâts ont été alloués à ce tour par les attaques de tir de cette unité.",
       "Effet : Jetez un dé. Sur 3+, soustrayez 1\" à la caractéristique de Mouvement de la cible jusqu'au début de votre prochain tour."
      ]
     },
     {
      "c": "start",
      "t": "Début de Votre Tour (à partir du 3e round)",
-     "n": "Fiery Reinforcements",
+     "n": "Renforts Ardents",
      "x": [
-      "Cette unité n'est pas placée pendant la phase de déploiement.",
-      "Effet : À partir du troisième round de bataille, placez cette unité à 1\" d'un bord du champ de bataille et à plus de 6\" de toutes les unités ennemies."
+      "Votre unité d'Âtregardes Auriques n'est pas placée à la phase de déploiement.",
+      "Effet : À partir du troisième round de bataille, placez cette unité sur le champ de bataille, à 1\" du bord du champ de bataille et à plus de 6\" des unités ennemies."
      ]
     }
    ],
@@ -117,17 +117,17 @@
      {
       "c": "passive",
       "t": "Passif",
-      "n": "Fury for the Fallen",
+      "n": "Fureur pour les Défunts",
       "x": [
-       "Effet : Ajoutez 1 à la caractéristique d'Attaques des armes de mêlée (sauf Compagnon) des unités amies tant que l'une de ces conditions est remplie : les Flameseekers ont 4 figurines ou moins ; les Hearthguard ont 2 figurines ou moins ; le Runesmiter a 3 points de dégâts ou plus ; votre général a 8 points de dégâts ou plus."
+       "Effet : Ajoutez 1 à la caractéristique d'Attaques des armes de mêlée utilisées par vos unités de Traqueflammes Vulkyns et d'Âtregardes Auriques tant qu'elles ont la moitié ou moins de leur nombre initial de figurines. Ajoutez 1 à la caractéristique d'Attaques des armes de mêlée de votre Frapperune Aurique tant qu'il a au moins 3 dégâts. Ajoutez 1 à la caractéristique d'Attaques des armes de mêlée de votre général tant qu'il a au moins 8 dégâts."
       ]
      },
      {
       "c": "charge",
       "t": "Une Fois par Bataille (Armée), Réaction : Vous avez annoncé une aptitude de Charge pour une unité amie",
-      "n": "Berserk Charge",
+      "n": "Charge Berserk",
       "x": [
-       "Effet : Relancez ce jet de charge. Si vous le faites et que l'unité a chargé à ce tour, elle a Frappe en Premier jusqu'au début de votre prochain tour."
+       "Effet : Vous pouvez relancer le jet de charge. Dans ce cas, jusqu'au début de votre prochain tour, l'unité qui utilise l'aptitude de CHARGE a FRAPPE EN PREMIER si elle a chargé au même tour."
       ]
      }
     ]
@@ -141,19 +141,19 @@
      {
       "c": "deploy",
       "t": "Une Fois par Bataille (Armée), Phase de Déploiement",
-      "n": "Eager for Battle",
+      "n": "Impatients d'en Découdre",
       "x": [
-       "Annonce : Choisissez comme cible une unité amie non-MONSTRE.",
-       "Effet : La cible peut effectuer un Mouvement Normal comme si c'était votre phase de mouvement."
+       "Annonce : Choisissez comme cible une unité amie autre qu'un MONSTRE.",
+       "Effet : La cible peut utiliser l'aptitude « Mouvement Normal » comme si c'était votre phase de mouvement."
       ]
      },
      {
       "c": "end",
       "t": "Une Fois par Tour (Armée), Fin du Tour Adverse",
-      "n": "Flaming Runes",
+      "n": "Runes Enflammées",
       "x": [
-       "Annonce : Choisissez une unité amie, puis comme cible une unité ennemie en mêlée avec elle.",
-       "Effet : Jetez 6 dés. Pour chaque 4+, infligez 1 dégât mortel à la cible. L'unité amie ne peut plus utiliser cette aptitude pour le restant de la bataille."
+       "Annonce : Choisissez une unité amie pour qu'elle utilise cette aptitude, puis choisissez comme cible une unité ennemie en mêlée avec elle.",
+       "Effet : Jetez 6 dés. Pour chaque jet de 4+, infligez 1 dégât mortel à la cible. L'unité qui utilise cette aptitude ne peut plus le faire pour le restant de la bataille."
       ]
      }
     ]
@@ -167,23 +167,23 @@
      {
       "c": "defense",
       "t": "Une Fois par Bataille, N'importe Quelle Phase de Mêlée",
-      "n": "Halo of Flames",
+      "n": "Halo de Flammes",
       "x": [
-       "Effet : Votre général a une Protection (4+) pour le restant du tour. À partir du début du tour suivant, soustrayez 1 à ses jets de protection pour le restant de la bataille."
+       "Effet : Votre général a une PROTECTION (4+) pour le restant du tour. Puis, à partir du début du prochain tour, soustrayez 1 aux jets de protection pour votre général pour le restant de la bataille."
       ]
      },
      {
       "c": "shoot",
       "t": "Une Fois par Bataille, Votre Phase de Tir",
-      "n": "Stoke the Fire",
+      "n": "Attiser le Feu",
       "x": [
-       "Effet : Pour cette phase, le Roaring Fyrestream a D3+4 Attaques. Pour chaque jet de touche de tir non modifié de 1, attribuez D3 points de dégâts à votre général une fois l'aptitude de Tir résolue. Aucun jet de protection n'est possible contre ces points de dégâts."
+       "Effet : Pour le restant de la phase, la caractéristique d'Attaques du Torrent de Feu Rugissant de votre général est D3+4 au lieu de 4. Pour chaque jet de touche non modifié de 1 pour les attaques de tir de votre général, allouez D3 dégâts à votre général après avoir résolu l'aptitude de TIR (on ne peut tenter aucun jet de protection contre ces dégâts)."
       ]
      },
      {
       "c": "end",
       "t": "Fin de N'importe Quel Tour",
-      "n": "Fyrespawn",
+      "n": "Pyrocréature",
       "x": [
        "Annonce : Choisissez comme cible une unité ennemie en mêlée avec votre général.",
        "Effet : Infligez 1 dégât mortel à la cible."
@@ -192,9 +192,9 @@
      {
       "c": "passive",
       "t": "Passif",
-      "n": "Lodgefather",
+      "n": "Père de la Loge",
       "x": [
-       "Effet : Ajoutez 1 aux jets de protection des unités amies non-MONSTRE entièrement à 3\" de votre général."
+       "Effet : Ajoutez 1 aux jets de protection pour les unités amies autres que des MONSTRES tant qu'elles sont entièrement à 3\" de votre général."
       ]
      }
     ]
@@ -202,19 +202,19 @@
   ]
  },
  "when": {
-  "Fury for the Fallen": ["fight", "fight-opp"],
-  "Berserk Charge": ["charge"],
-  "Eager for Battle": ["deploy"],
-  "Flaming Runes": ["end-opp"],
-  "Halo of Flames": ["fight", "fight-opp"],
-  "Stoke the Fire": ["shoot"],
-  "Fyrespawn": ["end", "end-opp"],
-  "Lodgefather": ["shoot-opp", "fight-opp"],
-  "Volcanic Blood": ["end", "end-opp"],
-  "Battle Damaged": ["fight", "fight-opp"],
-  "Awaken the Runes": ["hero"],
-  "Confounded Beast!": ["fight", "fight-opp"],
-  "Molten Rock Bolts": ["shoot"],
-  "Fiery Reinforcements": ["start"]
+  "Fureur pour les Défunts": ["fight", "fight-opp"],
+  "Charge Berserk": ["charge"],
+  "Impatients d'en Découdre": ["deploy"],
+  "Runes Enflammées": ["end-opp"],
+  "Halo de Flammes": ["fight", "fight-opp"],
+  "Attiser le Feu": ["shoot"],
+  "Pyrocréature": ["end", "end-opp"],
+  "Père de la Loge": ["shoot-opp", "fight-opp"],
+  "Sang Volcanique": ["end", "end-opp"],
+  "Stigmates de Guerre": ["fight", "fight-opp"],
+  "Éveiller les Runes": ["hero"],
+  "Maudite Bête !": ["fight", "fight-opp"],
+  "Pierres en Fusion": ["shoot"],
+  "Renforts Ardents": ["start"]
  }
 });
