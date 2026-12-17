@@ -630,6 +630,11 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
 .csh .sec small{display:block;margin-top:2px;font:500 11px var(--display);letter-spacing:.08em;opacity:.8}
 .cdel{flex:none;background:none;border:1px solid rgba(255,255,255,.45);color:inherit;border-radius:6px;padding:6px 10px;font:600 12px var(--body);text-transform:none;letter-spacing:0;cursor:pointer}
 .cdel.arm{background:#b33a2b;border-color:#b33a2b;color:#fff}
+.csh .sec{cursor:pointer;user-select:none}
+.ctog{flex:none;display:flex;width:22px;height:22px;transition:transform .2s}
+.ctog svg{width:22px;height:22px}
+.csh.open .ctog{transform:rotate(180deg)}
+.ccount{margin:0;font-weight:600;font-size:14px}
 .cunit{padding:12px 0;border-top:1px solid var(--line)}
 .cunit:first-of-type{border-top:0;padding-top:0}
 .cunit b{display:block;margin:0 0 8px}
@@ -715,7 +720,7 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
 <footer class="foot">
   <button type="button" class="sup-link theme-btn" id="theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button>
   <p>© 2026 elcounter. Tous droits réservés.</p>
-  <p>SpearCounter version 2.25.2 · MAJ 17-12-2026</p>
+  <p>SpearCounter version 2.26.0 · MAJ 17-12-2026</p>
   <p>Application non officielle, non affiliée à Games Workshop.</p>
   <p>Spearhead est une marque de Games Workshop Ltd.</p>
 </footer>
@@ -1183,6 +1188,9 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
   const collGet = () => { try { const v = JSON.parse(localStorage.getItem(COLL_KEY)); return v && typeof v === "object" && !Array.isArray(v) ? v : {}; } catch (e) { return {}; } };
   const collSet = c => { try { localStorage.setItem(COLL_KEY, JSON.stringify(c)); } catch (e) {} };
   let collArm = "";
+  const COLL_OPEN = "sc-coll-open";
+  const collOpen = () => { try { return JSON.parse(localStorage.getItem(COLL_OPEN)) || []; } catch(e) { return []; } };
+  const collOpenSet = L => { try { localStorage.setItem(COLL_OPEN, JSON.stringify(L)); } catch(e) {} };
   function collStats(sh, C){
     const n = [0, 0, 0]; sh.units.forEach(u => { n[+(C[sh.id] || {})[u.id] || 0]++; });
     return {a:n[0], e:n[1], p:n[2], t:sh.units.length};
@@ -1202,18 +1210,22 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
     h += `<div class="panel"><h3 class="sec">Mes Spearheads</h3><div class="body"><label class="lbl" for="coll-add">Ajouter une Spearhead que tu possèdes</label>
       <select id="coll-add"><option value="">Choisir…</option>${allianceKeys.map(a => { const L = byAlliance[a].filter(sh => !C[sh.id]); return L.length ? `<optgroup label="${esc(a)}">${L.map(sh => `<option value="${sh.id}">${esc(sh.name)}${sh.faction ? " (" + esc(sh.faction) + ")" : ""}</option>`).join("")}</optgroup>` : ""; }).join("")}</select>
       ${own.length ? "" : `<p class="hint">Sélectionne tes Spearheads : leurs unités s'affichent, il ne te reste qu'à indiquer où en est la peinture de chacune.</p>`}</div></div>`;
-    h += own.map(sh => `<div class="panel csh"><h3 class="sec"><span>${esc(sh.name)}${sh.faction ? `<small>${esc(sh.faction)}</small>` : ""}</span><button type="button" class="cdel${collArm === sh.id ? " arm" : ""}" data-cdel="${sh.id}">${collArm === sh.id ? "Confirmer" : "Retirer"}</button></h3><div class="body">
-      ${sh.units.map(u => { const v = +C[sh.id][u.id] || 0; return `<div class="cunit"><b>${esc(u.en)}</b><div class="cpk">${C_LAB.map((lab, k) => `<button type="button" class="s${k}" data-csh="${sh.id}" data-cu="${esc(u.id)}" data-ck="${k}" aria-pressed="${v === k}">${lab}</button>`).join("")}</div></div>`; }).join("")}
-      ${collBar(collStats(sh, C), true)}</div></div>`).join("");
+    const OP = collOpen();
+    h += own.map(sh => { const op = OP.includes(sh.id), st = collStats(sh, C); return `<div class="panel csh${op ? " open" : ""}"><h3 class="sec" data-ctog="${sh.id}" role="button" tabindex="0" aria-expanded="${op}"><span>${esc(sh.name)}${sh.faction ? `<small>${esc(sh.faction)}</small>` : ""}</span><button type="button" class="cdel${collArm === sh.id ? " arm" : ""}" data-cdel="${sh.id}">${collArm === sh.id ? "Confirmer" : "Retirer"}</button><span class="ctog" aria-hidden="true">${I('<path d="M6 9l6 6 6-6"/>')}</span></h3><div class="body">
+      ${op ? "" : `<p class="ccount">${st.p}/${st.t} ${st.p > 1 ? "peintes" : "peinte"}</p>`}
+      ${!op ? "" : sh.units.map(u => { const v = +C[sh.id][u.id] || 0; return `<div class="cunit"><b>${esc(u.en)}</b><div class="cpk">${C_LAB.map((lab, k) => `<button type="button" class="s${k}" data-csh="${sh.id}" data-cu="${esc(u.id)}" data-ck="${k}" aria-pressed="${v === k}">${lab}</button>`).join("")}</div></div>`; }).join("")}
+      ${collBar(st, true)}</div></div>`; }).join("");
     h += `<p class="hint">Ta collection est enregistrée sur cet appareil, et synchronisée si tu es connecté à ton compte.</p>`;
     $("coll").innerHTML = h;
   }
+  $("coll").addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.matches("[data-ctog]")) { e.preventDefault(); e.target.click(); } });
   $("coll").addEventListener("change", e => {
     if (e.target.id !== "coll-add" || !e.target.value) return;
     const C = collGet(); C[e.target.value] = {}; collSet(C); collArm = ""; renderColl();
   });
   $("coll").addEventListener("click", e => {
-    const d = e.target.closest("[data-cdel]"), b = e.target.closest("[data-ck]");
+    const d = e.target.closest("[data-cdel]"), b = e.target.closest("[data-ck]"), t = e.target.closest("[data-ctog]");
+    if (t && !d) { const L = collOpen(), id = t.dataset.ctog, i = L.indexOf(id); if (i < 0) L.push(id); else L.splice(i, 1); collOpenSet(L); renderColl(); return; }
     if (d) {
       if (collArm !== d.dataset.cdel) collArm = d.dataset.cdel;
       else { const C = collGet(); delete C[collArm]; collSet(C); collArm = ""; }
