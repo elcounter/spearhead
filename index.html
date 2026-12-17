@@ -7,7 +7,7 @@
 <link rel="manifest" href="manifest.webmanifest?v=2.22.0">
 <meta name="theme-color" content="#5a2a17" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#3a1c10" media="(prefers-color-scheme: dark)">
-<script>try { if (localStorage.getItem("sc-theme-v2") !== "light") document.documentElement.dataset.theme = "dark"; } catch (e) {}</script>
+<script>try { if (localStorage.getItem("sc-theme-v2") === "dark") document.documentElement.dataset.theme = "dark"; } catch (e) {}</script>
 <link rel="icon" type="image/png" sizes="32x32" href="icons/sc5-favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/sc5-icon-192.png">
 <link rel="apple-touch-icon" href="icons/sc5-apple-touch-icon.png">
@@ -711,7 +711,7 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
 <footer class="foot">
   <button type="button" class="sup-link theme-btn" id="theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button>
   <p>© 2026 elcounter. Tous droits réservés.</p>
-  <p>SpearCounter version 2.24.3 · MAJ 16-12-2026</p>
+  <p>SpearCounter version 2.24.4 · MAJ 17-12-2026</p>
   <p>Application non officielle, non affiliée à Games Workshop.</p>
   <p>Spearhead est une marque de Games Workshop Ltd.</p>
 </footer>
@@ -830,6 +830,7 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
   const card = ([href, n, d, svg]) => `<a class="fcard" href="${href.startsWith("mailto:") || href.startsWith("#") ? href : "#" + href}"><span class="ficon">${I(svg)}</span><span><b>${n}</b><br>${d}</span></a>`;
   // Nouveautés : ajouter une entrée en tête à chaque mise à jour
   const NEWS = [
+    {d:"17-12-2026", v:"2.24.4", x:["Retour du mode clair par défaut."]},
     {d:"16-12-2026", v:"2.24.3", x:["Mode sombre activé par défaut (bouton en bas pour passer en mode clair).","Dernières Spearheads ajoutées : Griffes de Tepok (Séraphons), Magmic Fyrd (Forts Khazalites), Sentinels of Embergard (Cités de Sigmar), Slasher Host (Hantenuits) et Bande de Cherche-Gueule (Hordegueules Ogors)."]},
     {d:"03-12-2026", v:"2.22.0", x:["Recherche de socles pour tes proxies, toutes factions."]},
     {d:"02-12-2026", v:"2.21.0", x:["Partie : accès direct au mémo des phases et au mémo des unités des deux joueurs.","Partie : l'écran reste allumé pendant une partie en cours."]},
