@@ -644,6 +644,15 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
 .cpk button[aria-pressed="true"].s1{background:#d4ae3f;border-color:#d4ae3f;color:#2e2a26}
 .cpk button[aria-pressed="true"].s2{background:#3f7d4a;border-color:#3f7d4a;color:#fff}
 @media (max-width:420px){.hm{width:34px}.hm svg{width:21px;height:21px}}
+/* Carrés des factions : style clair avec ombre, comme les règles de WarCounter */
+#home .sh-link{background:var(--card);color:var(--ink);border-radius:10px;border-top:4px solid var(--bar);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+#home .sh-link:hover{background:#faf7f2}
+#home .sh-link small{color:var(--muted)}
+#home .fav{background:rgba(0,0,0,.06)}
+#home .fav svg{stroke:var(--muted)}
+#home .fav.on svg{stroke:#c24a2c}
+html[data-theme="dark"] #home .sh-link:hover{background:var(--colhead)}
+html[data-theme="dark"] #home .fav{background:rgba(255,255,255,.08)}
 </style>
 </head>
 <body>
@@ -720,7 +729,7 @@ html[data-theme="dark"] .btn-warcounter{background:linear-gradient(180deg,#5a2a1
 <footer class="foot">
   <button type="button" class="sup-link theme-btn" id="theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button>
   <p>© 2026 elcounter. Tous droits réservés.</p>
-  <p>SpearCounter version 2.26.5 · MAJ 18-12-2026</p>
+  <p>SpearCounter version 2.26.6 · MAJ 18-12-2026</p>
   <p>Application non officielle, non affiliée à Games Workshop.</p>
   <p>Spearhead est une marque de Games Workshop Ltd.</p>
 </footer>
