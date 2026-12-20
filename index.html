@@ -177,8 +177,10 @@ main{padding-block:16px 40px}
 #home .sh-link small{margin-top:4px;font-size:9.5px;letter-spacing:.04em}
 #home .fav{top:4px;right:4px;width:26px;height:26px}
 #home .fav svg{width:15px;height:15px}
-#home .sh-link.has-img{padding-top:8px;align-content:center;gap:4px}
-#home .sh-thumb{display:block;width:52px;height:52px;margin:0 auto;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--line)}
+#home .sh-link.has-img{padding:0;overflow:hidden;align-content:end;place-items:stretch}
+#home .sh-thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#home .sh-link.has-img>span:not(.fav){position:relative;display:block;padding:14px 4px 6px;background:linear-gradient(transparent,color-mix(in srgb,var(--card) 92%,transparent) 30%);font-size:12px}
+#home .sh-link.has-img small{margin-top:2px}
 .fav{position:absolute;top:8px;right:8px;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.35);cursor:pointer}
 .fav svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}
 .fav.on svg{fill:#e5484d;stroke:#e5484d}
@@ -732,7 +734,7 @@ html[data-theme="dark"] #home .fav{background:rgba(255,255,255,.08)}
   <button type="button" class="sup-link theme-btn" id="theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button>
   <p>Application créée par un fan avec 🤎</p>
   <p>© 2026 elcounter. Tous droits réservés.</p>
-  <p>SpearCounter version 2.26.12 · MAJ 20-12-2026</p>
+  <p>SpearCounter version 2.26.13 · MAJ 20-12-2026</p>
   <p>Application non officielle, non affiliée à Games Workshop.</p>
 </footer>
 
