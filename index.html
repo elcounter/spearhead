@@ -177,6 +177,8 @@ main{padding-block:16px 40px}
 #home .sh-link small{margin-top:4px;font-size:9.5px;letter-spacing:.04em}
 #home .fav{top:4px;right:4px;width:26px;height:26px}
 #home .fav svg{width:15px;height:15px}
+#home .sh-link.has-img{padding-top:8px;align-content:center;gap:4px}
+#home .sh-thumb{display:block;width:52px;height:52px;margin:0 auto;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--line)}
 .fav{position:absolute;top:8px;right:8px;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.35);cursor:pointer}
 .fav svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}
 .fav.on svg{fill:#e5484d;stroke:#e5484d}
@@ -730,7 +732,7 @@ html[data-theme="dark"] #home .fav{background:rgba(255,255,255,.08)}
   <button type="button" class="sup-link theme-btn" id="theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button>
   <p>Application créée par un fan avec 🤎</p>
   <p>© 2026 elcounter. Tous droits réservés.</p>
-  <p>SpearCounter version 2.26.10 · MAJ 20-12-2026</p>
+  <p>SpearCounter version 2.26.11 · MAJ 20-12-2026</p>
   <p>Application non officielle, non affiliée à Games Workshop.</p>
 </footer>
 
@@ -941,7 +943,9 @@ html[data-theme="dark"] #home .fav{background:rgba(255,255,255,.08)}
     mort: SVG('<path d="M12 2.5c-4.7 0-8 3.3-8 7.6 0 2.7 1.3 4.6 3 5.6V19c0 .8.6 1.4 1.4 1.4h7.2c.8 0 1.4-.6 1.4-1.4v-3.3c1.7-1 3-2.9 3-5.6 0-4.3-3.3-7.6-8-7.6z"/><circle cx="8.8" cy="11" r="2" fill="#fff"/><circle cx="15.2" cy="11" r="2" fill="#fff"/><path d="M11.2 16h1.6M10 20.4v-2.2M14 20.4v-2.2" stroke="#fff" stroke-width="1.2"/>', 1),
     destruction: SVG('<path d="M11 6h2v16h-2z"/><path d="M13 4.5c3.5-.5 6.5 1 8 3.5-1 3-3.5 5.4-8 5.5zM11 4.5C7.5 4 4.5 5.5 3 8c1 3 3.5 5.4 8 5.5z"/>', 1)
   };
-  const PACK_ICO = {
+  // Illustrations des Spearheads (vignettes de l'accueil)
+const SH_IMG = { hashut:"img/sh-hashut.webp" };
+const PACK_ICO = {
     "cite-de-cendre": SVG('<path d="M2 22V10h1.6V8.4h1.6V10h1.1V8.4h1.6V10H9.5v4.2h5V10h1.6V8.4h1.6V10h1.1V8.4h1.6V10H22v12h-7.6v-3.4a2.4 2.4 0 0 0-4.8 0V22z" fill="#a3a8ad"/><g fill="#5d6166"><rect x="5" y="12.5" width="1.4" height="3" rx=".7"/><rect x="17.6" y="12.5" width="1.4" height="3" rx=".7"/><path d="M9.5 14.2h5v1H9.5z"/></g>', 1),
     "double": SVG('<rect x="2.5" y="8" width="11" height="11" rx="2.2" transform="rotate(-12 8 13.5)"/><rect x="10.5" y="3" width="11" height="11" rx="2.2" transform="rotate(10 16 8.5)"/><g fill="#4a3b33"><circle cx="5.6" cy="11.6" r="1.1"/><circle cx="8" cy="13.5" r="1.1"/><circle cx="10.4" cy="15.4" r="1.1"/><circle cx="13.6" cy="5.6" r="1.1"/><circle cx="18.6" cy="6.4" r="1.1"/><circle cx="12.9" cy="10.4" r="1.1"/><circle cx="17.9" cy="11.3" r="1.1"/></g>', 1),
     "feu-et-jade": SVG('<g transform="translate(3.6 -1.2) scale(.7)"><path d="M12 2c1 4 5.5 6 5.5 11.5A5.5 5.5 0 0 1 12 22a5.5 5.5 0 0 1-5.5-5.5c0-3 1.7-4.6 2.8-6.2.4 1.6 1 2.6 2 3.2C11 9.5 11 5.5 12 2z" fill="#e8743b"/><path d="M12 10.5c.6 2 2.8 3.2 2.8 6a2.8 2.8 0 0 1-5.6 0c0-1.7 1-2.7 1.7-3.6.2.8.6 1.3 1.1 1.5-.1-1.5-.4-2.6 0-3.9z" fill="#f6cf5a"/></g><g transform="translate(4.1 7.4) scale(.66)"><path d="M7 3.5h10l4.5 5.5L12 21 2.5 9z" fill="#3f9a63"/><path d="M2.5 9h19M7 3.5 9.5 9 12 21l2.5-12L17 3.5" stroke="#bfe8cc" stroke-width="1.2" fill="none" stroke-linejoin="round"/><path d="M7 3.5h10l4.5 5.5L12 21 2.5 9z" fill="none" stroke="#24683f" stroke-width="1.4" stroke-linejoin="round"/></g>', 1),
@@ -967,7 +971,7 @@ html[data-theme="dark"] #home .fav{background:rgba(255,255,255,.08)}
   const HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.2 5.2 3.1 1.6-1.9 3.1-3.1 5.2-3.1 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>';
   function shBtn(sh) {
     const on = favs().includes(sh.id);
-    return `<button type="button" class="unit-link sh-link" data-id="${sh.id}" data-q="${esc(normF(sh.name + " " + (sh.faction || "") + " " + allianceOf(sh)))}"><span>${esc(sh.name)}${sh.faction ? `<small>${esc(sh.faction)}</small>` : ""}</span><span class="fav${on ? " on" : ""}" role="button" tabindex="0" data-fav="${sh.id}" aria-pressed="${on}" aria-label="${on ? "Retirer des favoris" : "Ajouter aux favoris"}">${HEART}</span></button>`;
+    return `<button type="button" class="unit-link sh-link${SH_IMG[sh.id] ? " has-img" : ""}" data-id="${sh.id}" data-q="${esc(normF(sh.name + " " + (sh.faction || "") + " " + allianceOf(sh)))}">${SH_IMG[sh.id] ? `<img class="sh-thumb" src="${SH_IMG[sh.id]}" alt="" loading="lazy" width="52" height="52">` : ""}<span>${esc(sh.name)}${sh.faction ? `<small>${esc(sh.faction)}</small>` : ""}</span><span class="fav${on ? " on" : ""}" role="button" tabindex="0" data-fav="${sh.id}" aria-pressed="${on}" aria-label="${on ? "Retirer des favoris" : "Ajouter aux favoris"}">${HEART}</span></button>`;
   }
   const byAlliance = {};
   SPEARHEADS.forEach(sh => {

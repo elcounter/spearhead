@@ -2,13 +2,14 @@
 // Changer VERSION à chaque mise à jour du site pour forcer le rafraîchissement du cache.
 // ASSETS (app et données, légers) : mis en cache à l'installation. IMAGES : cache séparé et durable, rempli en arrière-plan.
 // Penser à ajouter chaque nouveau fichier de données à ASSETS.
-const VERSION = "spearcounter-2.26.10";
+const VERSION = "spearcounter-2.26.11";
 const ASSETS = [
   "./",
   "./index.html",
   "./partie.js",
   "./compte.js",
   "./socles.js",
+  "./img/sh-hashut.webp",
   "./fonts/fonts.css",
   "./fonts/oswald-latin-500-normal.woff2",
   "./fonts/oswald-latin-600-normal.woff2",
