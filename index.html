@@ -178,6 +178,7 @@ main{padding-block:16px 40px}
 #home .fav{top:4px;right:4px;width:26px;height:26px}
 #home .fav svg{width:15px;height:15px}
 #home .sh-link.has-img{padding:0;overflow:hidden;align-content:end;place-items:stretch}
+.sh-hero{display:block;width:min(300px,80%);aspect-ratio:5/4;object-position:50% 0;margin:0 auto 12px;border-radius:14px;object-fit:cover;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.12)}
 #home .sh-thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #home .sh-link.has-img>span:not(.fav){position:relative;display:block;padding:14px 4px 6px;background:linear-gradient(transparent,color-mix(in srgb,var(--card) 92%,transparent) 30%);font-size:12px}
 #home .sh-link.has-img small{margin-top:2px}
@@ -584,7 +585,7 @@ html[data-theme="dark"] .btn-warcounter small{color:#d3bfad}
 #splash .sp-c img{position:static;width:auto;height:calc(var(--u)*180);margin:0;animation-duration:1.4s}
 #splash .sp-c span{position:static;width:calc(var(--u)*104);height:calc(var(--u)*14);background:#d3bfad}
 #sp-msg{transform:translateY(calc(min(100vw,444px)*.0121 + 19px))}
-/* Couleurs de phase pastel (WarCounter 2.27.0) */
+/* Couleurs de phase pastel (WarCounter 2.27.1) */
 :root{--ph-hero:#e6d79a;--ph-shoot:#aac4d8;--ph-fight:#e0a69c;--ph-charge:#ebbd92;--ph-passive:#3a3633;--ph-end:#c8b6da;--ph-defense:#b9cd9c;--ph-move:#cfcac3}
 .ab-head,.phase > summary{color:var(--ct,#2e2a26)}
 .phase > summary .count{background:rgba(46,42,38,.15);color:inherit}
@@ -734,7 +735,7 @@ html[data-theme="dark"] #home .fav{background:rgba(255,255,255,.08)}
   <button type="button" class="sup-link theme-btn" id="theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button>
   <p>Application créée par un fan avec 🤎</p>
   <p>© 2026 elcounter. Tous droits réservés.</p>
-  <p>SpearCounter version 2.27.0 · MAJ 20-12-2026</p>
+  <p>SpearCounter version 2.27.1 · MAJ 20-12-2026</p>
   <p>Application non officielle, non affiliée à Games Workshop.</p>
 </footer>
 
@@ -1103,7 +1104,7 @@ const PACK_ICO = {
   // ---------- Mémo ----------
   function renderMemo(){
     const cp = (window.COMPOS || {})[SH.id];
-    $("compo").innerHTML = cp ? `<div class="panel"><h3 class="sec">Composition</h3><div class="body compo"><p><b>Général</b></p><ul><li>${esc(cp[0])}</li></ul>${cp.length > 1 ? `<p><b>Unités</b></p><ul>${cp.slice(1).filter(x => x[0] !== "*").map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${cp.filter(x => x[0] === "*").map(x => `<p class="note"><i>${esc(x.slice(1))}</i></p>`).join("")}</div></div>` : "";
+    $("compo").innerHTML = cp ? `${SH_IMG[SH.id] ? `<img class="sh-hero" src="${SH_IMG[SH.id]}" alt="">` : ""}<div class="panel"><h3 class="sec">Composition</h3><div class="body compo"><p><b>Général</b></p><ul><li>${esc(cp[0])}</li></ul>${cp.length > 1 ? `<p><b>Unités</b></p><ul>${cp.slice(1).filter(x => x[0] !== "*").map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${cp.filter(x => x[0] === "*").map(x => `<p class="note"><i>${esc(x.slice(1))}</i></p>`).join("")}</div></div>` : "";
     $("list").innerHTML = SH.units.map(u => `<button type="button" class="unit-link" data-id="${u.id}">${renfBadge(u, false)}${unitIco(u, false)}<span>${esc(u.en).replace(/-/g, "\u2011")}</span></button>`).join("");
   }
   $("list").addEventListener("click", e => { const t = e.target.closest(".unit-link"); if (t) location.hash = SH.id + "/u/" + t.dataset.id; });
