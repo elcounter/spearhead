@@ -734,7 +734,7 @@ html[data-theme="dark"] #home .fav{background:rgba(255,255,255,.08)}
   <button type="button" class="sup-link theme-btn" id="theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button>
   <p>Application créée par un fan avec 🤎</p>
   <p>© 2026 elcounter. Tous droits réservés.</p>
-  <p>SpearCounter version 2.26.19 · MAJ 20-12-2026</p>
+  <p>SpearCounter version 2.27.0 · MAJ 20-12-2026</p>
   <p>Application non officielle, non affiliée à Games Workshop.</p>
 </footer>
 
@@ -947,7 +947,7 @@ html[data-theme="dark"] #home .fav{background:rgba(255,255,255,.08)}
   };
   // Illustrations des Spearheads (vignettes de l'accueil)
 // Illustrations par faction (vignettes de l'accueil) — masquées tant que SHOW_FA_IMG = false
-const SHOW_FA_IMG = false;
+const SHOW_FA_IMG = true;
 const FA_IMG = {
   "Abyssaux Idoneths":"img/fa-idoneth.webp",
   "Cités de Sigmar":"img/fa-cites-sigmar.webp",
@@ -969,6 +969,11 @@ const FA_IMG = {
   "Collecteurs Ossiarques":"img/fa-ossiarques.webp",
   "Cours de Mangechairs":"img/fa-mangechairs.webp",
   "Hantenuits":"img/fa-hantenuits.webp",
+  "Seigneurs Ruinemânes":"img/fa-ruinemanes.webp",
+  "Clans Guerriers Orruks":"img/fa-orruks.webp",
+  "Fils de Béhémat":"img/fa-behemat.webp",
+  "Hordegueules Ogors":"img/fa-ogors.webp",
+  "Vils du Fielobscur":"img/fa-fielobscur.webp",
   "Helsmiths of Hashut":"img/fa-hashut.webp"
 };
 const SH_IMG = new Proxy({}, { get: (_, id) => { if (!SHOW_FA_IMG) return ""; const sh = (window.SPEARHEADS || []).find(x => x.id === id); return (sh && FA_IMG[sh.faction]) || ""; } });
