@@ -735,7 +735,7 @@ html[data-theme="dark"] #home .fav{background:rgba(255,255,255,.08)}
   <button type="button" class="sup-link theme-btn" id="theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button>
   <p>Application créée par un fan avec 🤎</p>
   <p>© 2026 elcounter. Tous droits réservés.</p>
-  <p>SpearCounter version 2.27.1 · MAJ 20-12-2026</p>
+  <p>SpearCounter version 2.27.2 · MAJ 21-12-2026</p>
   <p>Application non officielle, non affiliée à Games Workshop.</p>
 </footer>
 
@@ -977,7 +977,7 @@ const FA_IMG = {
   "Vils du Fielobscur":"img/fa-fielobscur.webp",
   "Helsmiths of Hashut":"img/fa-hashut.webp"
 };
-const SH_IMG = new Proxy({}, { get: (_, id) => { if (!SHOW_FA_IMG) return ""; const sh = (window.SPEARHEADS || []).find(x => x.id === id); return (sh && FA_IMG[sh.faction]) || ""; } });
+const SH_IMG = new Proxy({}, { get: (_, id) => { if (!SHOW_FA_IMG) return ""; if (id === "fyrd-magmatique") return FA_IMG["Pyrotueurs"]; const sh = (window.SPEARHEADS || []).find(x => x.id === id); return (sh && FA_IMG[sh.faction]) || ""; } });
 const PACK_ICO = {
     "cite-de-cendre": SVG('<path d="M2 22V10h1.6V8.4h1.6V10h1.1V8.4h1.6V10H9.5v4.2h5V10h1.6V8.4h1.6V10h1.1V8.4h1.6V10H22v12h-7.6v-3.4a2.4 2.4 0 0 0-4.8 0V22z" fill="#a3a8ad"/><g fill="#5d6166"><rect x="5" y="12.5" width="1.4" height="3" rx=".7"/><rect x="17.6" y="12.5" width="1.4" height="3" rx=".7"/><path d="M9.5 14.2h5v1H9.5z"/></g>', 1),
     "double": SVG('<rect x="2.5" y="8" width="11" height="11" rx="2.2" transform="rotate(-12 8 13.5)"/><rect x="10.5" y="3" width="11" height="11" rx="2.2" transform="rotate(10 16 8.5)"/><g fill="#4a3b33"><circle cx="5.6" cy="11.6" r="1.1"/><circle cx="8" cy="13.5" r="1.1"/><circle cx="10.4" cy="15.4" r="1.1"/><circle cx="13.6" cy="5.6" r="1.1"/><circle cx="18.6" cy="6.4" r="1.1"/><circle cx="12.9" cy="10.4" r="1.1"/><circle cx="17.9" cy="11.3" r="1.1"/></g>', 1),
