@@ -177,11 +177,6 @@ main{padding-block:16px 40px}
 #home .sh-link small{margin-top:4px;font-size:9.5px;letter-spacing:.04em}
 #home .fav{top:4px;right:4px;width:26px;height:26px}
 #home .fav svg{width:15px;height:15px}
-#home .sh-link.has-img{padding:0;overflow:hidden;align-content:end;place-items:stretch}
-.sh-hero{display:block;width:min(300px,80%);aspect-ratio:5/4;object-position:50% 0;margin:0 auto 12px;border-radius:14px;object-fit:cover;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.12)}
-#home .sh-thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-#home .sh-link.has-img>span:not(.fav){position:relative;display:block;padding:14px 4px 6px;background:linear-gradient(transparent,color-mix(in srgb,var(--card) 92%,transparent) 30%);font-size:12px}
-#home .sh-link.has-img small{margin-top:2px}
 .fav{position:absolute;top:8px;right:8px;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.35);cursor:pointer}
 .fav svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}
 .fav.on svg{fill:#e5484d;stroke:#e5484d}
@@ -735,7 +730,7 @@ html[data-theme="dark"] #home .fav{background:rgba(255,255,255,.08)}
   <button type="button" class="sup-link theme-btn" id="theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button>
   <p>Application créée par un fan avec 🤎</p>
   <p>© 2026 elcounter. Tous droits réservés.</p>
-  <p>SpearCounter version 2.28.0 · MAJ 24-12-2026</p>
+  <p>SpearCounter version 2.29.0 · MAJ 24-12-2026</p>
   <p>Application non officielle, non affiliée à Games Workshop.</p>
 </footer>
 
@@ -946,38 +941,6 @@ html[data-theme="dark"] #home .fav{background:rgba(255,255,255,.08)}
     mort: SVG('<path d="M12 2.5c-4.7 0-8 3.3-8 7.6 0 2.7 1.3 4.6 3 5.6V19c0 .8.6 1.4 1.4 1.4h7.2c.8 0 1.4-.6 1.4-1.4v-3.3c1.7-1 3-2.9 3-5.6 0-4.3-3.3-7.6-8-7.6z"/><circle cx="8.8" cy="11" r="2" fill="#fff"/><circle cx="15.2" cy="11" r="2" fill="#fff"/><path d="M11.2 16h1.6M10 20.4v-2.2M14 20.4v-2.2" stroke="#fff" stroke-width="1.2"/>', 1),
     destruction: SVG('<path d="M11 6h2v16h-2z"/><path d="M13 4.5c3.5-.5 6.5 1 8 3.5-1 3-3.5 5.4-8 5.5zM11 4.5C7.5 4 4.5 5.5 3 8c1 3 3.5 5.4 8 5.5z"/>', 1)
   };
-  // Illustrations des Spearheads (vignettes de l'accueil)
-// Illustrations par faction (vignettes de l'accueil) — masquées tant que SHOW_FA_IMG = false
-const SHOW_FA_IMG = true;
-const FA_IMG = {
-  "Abyssaux Idoneths":"img/fa-idoneth.webp",
-  "Cités de Sigmar":"img/fa-cites-sigmar.webp",
-  "Filles de Khaine":"img/fa-khaine.webp",
-  "Forts Khazalites":"img/fa-khazalite.webp",
-  "Magnats Kharadrons":"img/fa-kharadron.webp",
-  "Pyrotueurs":"img/fa-pyrotueurs.webp",
-  "Séraphons":"img/fa-seraphons.webp",
-  "Suzerains Lumineths":"img/fa-lumineth.webp",
-  "Sylvaneths":"img/fa-sylvaneth.webp",
-  "Éternels de l'Orage":"img/fa-eternels.webp",
-  "Disciples de Tzeentch":"img/fa-tzeentch.webp",
-  "Esclaves des Ténèbres":"img/fa-esclaves.webp",
-  "Héros Esclaves des Ténèbres":"img/fa-esclaves.webp",
-  "Lames de Khorne":"img/fa-khorne.webp",
-  "Hédonites de Slaanesh":"img/fa-slaanesh.webp",
-  "Putrescents de Nurgle":"img/fa-nurgle.webp",
-  "Skavens":"img/fa-skavens.webp",
-  "Collecteurs Ossiarques":"img/fa-ossiarques.webp",
-  "Cours de Mangechairs":"img/fa-mangechairs.webp",
-  "Hantenuits":"img/fa-hantenuits.webp",
-  "Seigneurs Ruinemânes":"img/fa-ruinemanes.webp",
-  "Clans Guerriers Orruks":"img/fa-orruks.webp",
-  "Fils de Béhémat":"img/fa-behemat.webp",
-  "Hordegueules Ogors":"img/fa-ogors.webp",
-  "Vils du Fielobscur":"img/fa-fielobscur.webp",
-  "Helsmiths of Hashut":"img/fa-hashut.webp"
-};
-const SH_IMG = new Proxy({}, { get: (_, id) => { if (!SHOW_FA_IMG) return ""; if (id === "fyrd-magmatique") return FA_IMG["Pyrotueurs"]; const sh = (window.SPEARHEADS || []).find(x => x.id === id); return (sh && FA_IMG[sh.faction]) || ""; } });
 const PACK_ICO = {
     "cite-de-cendre": SVG('<path d="M2 22V10h1.6V8.4h1.6V10h1.1V8.4h1.6V10H9.5v4.2h5V10h1.6V8.4h1.6V10h1.1V8.4h1.6V10H22v12h-7.6v-3.4a2.4 2.4 0 0 0-4.8 0V22z" fill="#a3a8ad"/><g fill="#5d6166"><rect x="5" y="12.5" width="1.4" height="3" rx=".7"/><rect x="17.6" y="12.5" width="1.4" height="3" rx=".7"/><path d="M9.5 14.2h5v1H9.5z"/></g>', 1),
     "double": SVG('<rect x="2.5" y="8" width="11" height="11" rx="2.2" transform="rotate(-12 8 13.5)"/><rect x="10.5" y="3" width="11" height="11" rx="2.2" transform="rotate(10 16 8.5)"/><g fill="#4a3b33"><circle cx="5.6" cy="11.6" r="1.1"/><circle cx="8" cy="13.5" r="1.1"/><circle cx="10.4" cy="15.4" r="1.1"/><circle cx="13.6" cy="5.6" r="1.1"/><circle cx="18.6" cy="6.4" r="1.1"/><circle cx="12.9" cy="10.4" r="1.1"/><circle cx="17.9" cy="11.3" r="1.1"/></g>', 1),
@@ -1004,7 +967,7 @@ const PACK_ICO = {
   const HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.2 5.2 3.1 1.6-1.9 3.1-3.1 5.2-3.1 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>';
   function shBtn(sh) {
     const on = favs().includes(sh.id);
-    return `<button type="button" class="unit-link sh-link${SH_IMG[sh.id] ? " has-img" : ""}" data-id="${sh.id}" data-q="${esc(normF(sh.name + " " + (sh.faction || "") + " " + allianceOf(sh)))}">${SH_IMG[sh.id] ? `<img class="sh-thumb" src="${SH_IMG[sh.id]}" alt="" loading="lazy" width="52" height="52">` : ""}<span>${esc(sh.name)}${sh.faction ? `<small>${esc(sh.faction)}</small>` : ""}</span><span class="fav${on ? " on" : ""}" role="button" tabindex="0" data-fav="${sh.id}" aria-pressed="${on}" aria-label="${on ? "Retirer des favoris" : "Ajouter aux favoris"}">${HEART}</span></button>`;
+    return `<button type="button" class="unit-link sh-link" data-id="${sh.id}" data-q="${esc(normF(sh.name + " " + (sh.faction || "") + " " + allianceOf(sh)))}"><span>${esc(sh.name)}${sh.faction ? `<small>${esc(sh.faction)}</small>` : ""}</span><span class="fav${on ? " on" : ""}" role="button" tabindex="0" data-fav="${sh.id}" aria-pressed="${on}" aria-label="${on ? "Retirer des favoris" : "Ajouter aux favoris"}">${HEART}</span></button>`;
   }
   const byAlliance = {};
   SPEARHEADS.forEach(sh => {
@@ -1104,7 +1067,7 @@ const PACK_ICO = {
   // ---------- Mémo ----------
   function renderMemo(){
     const cp = (window.COMPOS || {})[SH.id];
-    $("compo").innerHTML = cp ? `${SH_IMG[SH.id] ? `<img class="sh-hero" src="${SH_IMG[SH.id]}" alt="">` : ""}<div class="panel"><h3 class="sec">Composition</h3><div class="body compo"><p><b>Général</b></p><ul><li>${esc(cp[0])}</li></ul>${cp.length > 1 ? `<p><b>Unités</b></p><ul>${cp.slice(1).filter(x => x[0] !== "*").map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${cp.filter(x => x[0] === "*").map(x => `<p class="note"><i>${esc(x.slice(1))}</i></p>`).join("")}</div></div>` : "";
+    $("compo").innerHTML = cp ? `<div class="panel"><h3 class="sec">Composition</h3><div class="body compo"><p><b>Général</b></p><ul><li>${esc(cp[0])}</li></ul>${cp.length > 1 ? `<p><b>Unités</b></p><ul>${cp.slice(1).filter(x => x[0] !== "*").map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${cp.filter(x => x[0] === "*").map(x => `<p class="note"><i>${esc(x.slice(1))}</i></p>`).join("")}</div></div>` : "";
     $("list").innerHTML = SH.units.map(u => `<button type="button" class="unit-link" data-id="${u.id}">${renfBadge(u, false)}${unitIco(u, false)}<span>${esc(u.en).replace(/-/g, "\u2011")}</span></button>`).join("");
   }
   $("list").addEventListener("click", e => { const t = e.target.closest(".unit-link"); if (t) location.hash = SH.id + "/u/" + t.dataset.id; });
