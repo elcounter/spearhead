@@ -554,7 +554,7 @@ a{color:#8e3420}
 .stats .l{color:#2e2a26}
 .disc,.disc.wd,.disc.sv{border-radius:12px;background:#2e2a26;border:2px solid #d3bfad;box-shadow:0 1px 3px rgba(46,42,38,.35);color:#f1eadf}
 .disc.sv{background:#5a2a17}
-.disc.wd{background:#8e3420}
+.disc.wd{background:radial-gradient(circle at 40% 35%, #b5463a, #7a3b22 70%)}
 .g-btn.primary,.acc .btn.primary,.btn-install{background:linear-gradient(180deg,#7a3b22,#5a2a17);border-color:#5a2a17;color:#f1eadf}
 .g-btn.gold,.g-next,#g-next{background:#d3bfad;border-color:#b6ab9c;color:#2e2a26}
 .acc-warn,.g-loss{color:#a3341f}
@@ -735,7 +735,7 @@ html[data-theme="dark"] #home .fav{background:rgba(255,255,255,.08)}
   <button type="button" class="sup-link theme-btn" id="theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button>
   <p>Application créée par un fan avec 🤎</p>
   <p>© 2026 elcounter. Tous droits réservés.</p>
-  <p>SpearCounter version 2.27.2 · MAJ 21-12-2026</p>
+  <p>SpearCounter version 2.27.3 · MAJ 24-12-2026</p>
   <p>Application non officielle, non affiliée à Games Workshop.</p>
 </footer>
 
@@ -1213,11 +1213,13 @@ const PACK_ICO = {
     + '<g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M17 33a13 13 0 0 1 23-7"/><path d="M43 39a13 13 0 0 1-23 7"/></g>'
     + '<path d="M44 17v13H31z" fill="#fff"/><path d="M16 55V42h13z" fill="#fff"/></svg>';
   const renfBadge = (u, big) => isRenf(u) ? `<span class="renf${big ? " big" : ""}" role="img" aria-label="Renforts" title="Renforts">${RENF}</span>` : "";
+  // Protection permanente : caractéristique saisie, sinon mot-clé « PROTECTION (X+) »
+  const wardOf = u => u.stats.W || ((u.kw || "").match(/PROTECTION \((\d\+)\)/i) || [])[1] || "";
   function showUnit(u){
-    const s = u.stats;
+    const s = u.stats, wd = wardOf(u);
     let h = `<div class="hero-photo hero-ico has-renf">${renfBadge(u, true)}${unitIco(u, true)}<span class="u-type">${TYPE_LBL[unitType(u)]}</span></div>`;
-    h += `<div class="statband"><div class="stats" style="--n:${s.W ? 5 : 4}">` +
-      [[s.M,"Mouv.",""],[s.S,"Santé",""],[s.C,"Contrôle",""],[s.Sv,"Sauv."," sv"]].concat(s.W ? [[s.W,"Prot."," wd"]] : []).map(([v,l,c]) =>
+    h += `<div class="statband"><div class="stats" style="--n:${wd ? 5 : 4}">` +
+      [[s.M,"Mouv.",""],[s.S,"Santé",""],[s.C,"Contrôle",""],[s.Sv,"Sauv."," sv"]].concat(wd ? [[wd,"Prot."," wd"]] : []).map(([v,l,c]) =>
         `<div><div class="disc${c}">${esc(v)}</div><div class="l">${l}</div></div>`).join("") + `</div></div>`;
     const idx = u.weapons.map((w,i) => ({w,i}));
     h += weaponBlock(u, idx.filter(o => !isMelee(o.w)), true);
