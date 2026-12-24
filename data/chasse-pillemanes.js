@@ -49,5 +49,5 @@
       { c: "hero", t: "Votre Phase des Héros", n: "Morceaux Délicieux", x: ["Effet : Soignez (1) chaque unité de CAVALERIE amie à portée de mêlée de votre général."] }
     ]}
   ]},
-  when: { "Marée Basse": ["shoot-opp"], "Marée Montante": ["move"], "Marée Haute": ["fight", "fight-opp"], "Marée Descendante": ["move"], "Voie de la Vague de Crête": ["fight"], "Prédateurs Éthermarins": ["end", "end-opp"], "Archi-ritualiste": ["hero"], "Armure de Coquille Ferreuse": ["shoot-opp", "fight-opp"], "Illumination Mentale": ["fight", "fight-opp"], "Morceaux Délicieux": ["hero"], "Rituel de la Brume Rampante": ["hero"], "Décharge Biovoltaïque": ["charge", "charge-opp"], "Prédateurs Assoiffés de Sang": ["fight", "fight-opp"], "Coups de Taille": ["fight", "fight-opp"] }
+  when: { "Marée Basse": ["shoot-opp"], "Marée Montante": ["move"], "Marée Haute": ["fight", "fight-opp"], "Marée Descendante": ["move"], "Voie de la Vague de Crête": ["fight"], "Prédateurs Éthermarins": ["end", "end-opp"], "Archi-ritualiste": ["hero"], "Armure de Coquille Ferreuse": ["shoot-opp", "fight", "fight-opp"], "Illumination Mentale": ["fight", "fight-opp"], "Morceaux Délicieux": ["hero"], "Rituel de la Brume Rampante": ["hero"], "Décharge Biovoltaïque": ["charge", "charge-opp"], "Prédateurs Assoiffés de Sang": ["fight", "fight-opp"], "Coups de Taille": ["fight", "fight-opp"] }
 });

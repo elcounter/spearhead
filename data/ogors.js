@@ -259,6 +259,8 @@
   ]
  },
  "when": {
+  "Mur de Viande": ["shoot-opp", "fight", "fight-opp"],
+  "Trompe-la-Mort": ["shoot-opp", "fight", "fight-opp"],
   "Guerriers Nomades": [
    "deploy"
   ],
@@ -272,9 +274,7 @@
   "Déboulement Brutal": [
    "end"
   ],
-  "Nuages de Poussière Aveuglants": [
-   "move"
-  ],
+  "Nuages de Poussière Aveuglants": ["move", "fight"],
   "Ruine-Muraille": [
    "move"
   ],

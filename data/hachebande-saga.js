@@ -231,18 +231,12 @@
    "end",
    "end-opp"
   ],
-  "Icône de Grimnir": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Icône de Grimnir": ["shoot-opp", "fight", "fight-opp"],
   "Planter l'Icône": [
    "hero",
    "hero-opp"
   ],
-  "Le Devoir jusqu'à la Mort": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Le Devoir jusqu'à la Mort": ["shoot-opp", "fight", "fight-opp"],
   "Tourbillon de Destruction": [
    "fight"
   ]

@@ -189,15 +189,15 @@
   when: {
     "Descendants de l'Orage": ["move"],
     "Repoussez-les": ["end"],
-    "Défendre jusqu'au Bout": ["shoot-opp", "fight-opp"],
-    "La Prime Chasseresse": ["shoot", "fight"],
-    "Frappez avec la Rage de la Tempête": ["charge"],
+    "Défendre jusqu'au Bout": ["shoot-opp", "fight", "fight-opp"],
+    "La Prime Chasseresse": ["shoot", "fight", "fight-opp"],
+    "Frappez avec la Rage de la Tempête": ["charge", "fight"],
     "Éclat Éblouissant": ["move"],
     "Gerfaut Céleste": ["fight", "fight-opp"],
     "Championne de Sigmar": ["fight", "fight-opp"],
     "La Bannière des Reforgés": ["hero"],
     "La Force d'une Étoile Filante": ["charge"],
-    "Frappes d'Éclairs": ["fight"],
+    "Frappes d'Éclairs": ["fight", "fight-opp"],
     "Azyr Déchaîné": ["charge"]
   }
 });

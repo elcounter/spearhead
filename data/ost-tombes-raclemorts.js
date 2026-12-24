@@ -285,10 +285,7 @@
   "Roi des Os Ambulants": [
    "hero"
   ],
-  "Gardes Royaux": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Gardes Royaux": ["shoot-opp", "fight", "fight-opp"],
   "Condamnés à Ressusciter Derechef": [
    "end"
   ],

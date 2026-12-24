@@ -39,5 +39,5 @@
       { c: "passive", t: "Passif", n: "La Colère de Chotec", x: ["Effet : La caractéristique d'Attaques du Gantelet d'Éclat Solaire de votre général est de 6 au lieu d'un D6."] }
     ]}
   ]},
-  when: { "Bêtes des Sombres Jungles": ["fight", "fight-opp"], "Combattants Prédateurs": ["end", "end-opp"], "Gardiens des Cités-Temples": ["shoot-opp", "fight-opp"], "Regard de Sotek": ["end", "end-opp"], "Lame des Réalités": ["fight", "fight-opp"], "Vénérable Stratège": ["move-opp"], "La Colère de Chotec": ["shoot"], "Seigneur de Guerre Ancestral": ["hero"], "Stigmates de Guerre": ["fight", "fight-opp"], "Cohortes Ordonnées": ["shoot-opp", "fight-opp"], "Coups Brutaux": ["fight", "fight-opp"] }
+  when: { "Bêtes des Sombres Jungles": ["fight", "fight-opp"], "Combattants Prédateurs": ["end", "end-opp"], "Gardiens des Cités-Temples": ["shoot-opp", "fight", "fight-opp"], "Regard de Sotek": ["end", "end-opp"], "Lame des Réalités": ["fight", "fight-opp"], "Vénérable Stratège": ["move-opp"], "La Colère de Chotec": ["shoot"], "Seigneur de Guerre Ancestral": ["hero"], "Stigmates de Guerre": ["fight", "fight-opp"], "Cohortes Ordonnées": ["shoot-opp", "fight", "fight-opp"], "Coups Brutaux": ["fight", "fight-opp"] }
 });

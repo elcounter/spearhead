@@ -264,9 +264,7 @@
   ]
  },
  "when": {
-  "Sous la Lueur de la Mauvaise Lune": [
-   "start"
-  ],
+  "Sous la Lueur de la Mauvaise Lune": ["start", "move", "shoot-opp", "fight", "fight-opp", "end", "end-opp"],
   "Squigalanche": [
    "deploy",
    "move"
@@ -281,14 +279,8 @@
    "end",
    "end-opp"
   ],
-  "La Kagoule Moite": [
-   "shoot-opp",
-   "fight-opp"
-  ],
-  "Brouets de Champis Hallucinogènes": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "La Kagoule Moite": ["shoot-opp", "fight", "fight-opp"],
+  "Brouets de Champis Hallucinogènes": ["shoot-opp", "fight", "fight-opp"],
   "Champignon d'Ombrenuit": [
    "move-opp"
   ],

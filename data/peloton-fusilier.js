@@ -176,12 +176,13 @@
     ]
   },
   when: {
-    "Fortifiez la Position": ["shoot-opp", "fight-opp"],
+    "Écuyer-balistite": ["shoot"],
+    "Fortifiez la Position": ["shoot-opp", "fight", "fight-opp"],
     "Bien Approvisionnés": ["shoot"],
     "Chef Respecté": ["deploy"],
     "Tacticien Expert": ["move"],
     "Coup de Bouclier": ["move"],
-    "Accrochez-vous !": ["shoot-opp", "fight-opp"],
+    "Accrochez-vous !": ["shoot-opp", "fight", "fight-opp"],
     "Volée à Bout Portant": ["fight-opp"],
     "Cibles Identifiées": ["shoot"],
     "Armes Ardentes": ["hero"],

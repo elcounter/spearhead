@@ -299,17 +299,9 @@
    "fight",
    "fight-opp"
   ],
-  "Vacarme": [
-   "shoot-opp",
-   "fight-opp"
-  ],
-  "Couverts de Boue": [
-   "start"
-  ],
-  "Egomaniak": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Vacarme": ["shoot-opp", "fight", "fight-opp"],
+  "Couverts de Boue": ["start", "shoot-opp"],
+  "Egomaniak": ["shoot-opp", "fight", "fight-opp"],
   "Kaillou en Œil-de-Mork": [
    "move-opp",
    "shoot-opp"

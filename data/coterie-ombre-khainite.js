@@ -194,7 +194,7 @@
   when: {
     "Masqués par l'Ombre": ["charge"],
     "Saignez-les à Blanc": ["fight", "fight-opp"],
-    "Frappe Meurtrière": ["charge"],
+    "Frappe Meurtrière": ["charge", "fight"],
     "Avatar de l'Ombre": ["fight"],
     "Sang Bouillonnant": ["shoot"],
     "Exhortations Frénétiques": ["hero"],

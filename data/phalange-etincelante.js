@@ -303,10 +303,7 @@
   "Puissance de Hysh": [
    "hero"
   ],
-  "Compagnie Scintillante": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Compagnie Scintillante": ["shoot-opp", "fight", "fight-opp"],
   "Réactions Foudroyantes": [
    "fight",
    "fight-opp"
@@ -337,10 +334,7 @@
    "fight",
    "fight-opp"
   ],
-  "Gardiens": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Gardiens": ["shoot-opp", "fight", "fight-opp"],
   "Tirs en Cloche": [
    "shoot"
   ],

@@ -328,10 +328,7 @@
    "hero",
    "end"
   ],
-  "Flux Constant": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Flux Constant": ["shoot-opp", "fight", "fight-opp"],
   "Rites des Arcanes": [
    "hero"
   ],

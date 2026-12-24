@@ -331,20 +331,14 @@
    "hero",
    "hero-opp"
   ],
-  "Gardiens du Temple": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Gardiens du Temple": ["shoot-opp", "fight", "fight-opp"],
   "Tirs Incurvés": [
    "shoot"
   ],
   "Guide des Rafales": [
    "hero"
   ],
-  "Œil de la Tempête": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Œil de la Tempête": ["shoot-opp", "fight", "fight-opp"],
   "Ouragan": [
    "shoot",
    "shoot-opp"

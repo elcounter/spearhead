@@ -252,9 +252,7 @@
    "hero",
    "hero-opp"
   ],
-  "Soldez la Rancune": [
-   "deploy"
-  ],
+  "Soldez la Rancune": ["deploy", "fight", "fight-opp"],
   "Intimidation Hardie": [
    "hero"
   ],

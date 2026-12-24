@@ -203,7 +203,7 @@
   },
   when: {
     "Procession Spectrale": ["move"],
-    "Éthérés": ["shoot-opp", "fight-opp"],
+    "Éthérés": ["shoot-opp", "fight", "fight-opp"],
     "Incorporels": ["hero", "hero-opp"],
     "Effroi Croissant": ["end"],
     "Visage Impie": ["hero"],
@@ -213,7 +213,7 @@
     "Énergie d'Âmes Captives": ["hero"],
     "Un Maillon de la Chaîne": ["fight"],
     "Désespoir Forcené": ["charge-opp"],
-    "Hurlements Atroces": ["fight-opp"],
+    "Hurlements Atroces": ["fight", "fight-opp"],
     "Dématérialisation": ["move"]
   }
 });

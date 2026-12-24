@@ -270,13 +270,8 @@
    "end",
    "end-opp"
   ],
-  "Délire de l'Ost Chevaleresque": [
-   "charge"
-  ],
-  "Délire de la Sentinelle": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Délire de l'Ost Chevaleresque": ["charge", "fight"],
+  "Délire de la Sentinelle": ["shoot-opp", "fight", "fight-opp"],
   "Délire du Chasseur": [
    "fight",
    "fight-opp"

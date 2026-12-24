@@ -302,9 +302,7 @@
    "hero",
    "hero-opp"
   ],
-  "Artillerie Frénétique": [
-   "charge"
-  ],
+  "Artillerie Frénétique": ["charge", "fight"],
   "Instinct Sauvage": [
    "fight",
    "fight-opp"
@@ -312,18 +310,12 @@
   "Vilain Piège": [
    "move"
   ],
-  "Corpulence Remarquable": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Corpulence Remarquable": ["shoot-opp", "fight", "fight-opp"],
   "Chasseur Vétéran": [
    "hero",
    "hero-opp"
   ],
-  "Rester Utile": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Rester Utile": ["shoot-opp", "fight", "fight-opp"],
   "On s'Remue !": [
    "hero"
   ],

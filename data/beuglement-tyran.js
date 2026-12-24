@@ -341,17 +341,11 @@
    "charge",
    "charge-opp"
   ],
-  "Élevés pour leur Robustesse": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Élevés pour leur Robustesse": ["shoot-opp", "fight", "fight-opp"],
   "Longues-jambes": [
    "move"
   ],
-  "Flasque de Sang de Mastauroc": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Flasque de Sang de Mastauroc": ["shoot-opp", "fight", "fight-opp"],
   "Rugissement Tonitruant": [
    "fight",
    "fight-opp"

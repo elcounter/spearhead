@@ -81,14 +81,16 @@
     ]}
   ]},
   when: {
+    "Résilience Démoniaque": ["shoot-opp", "fight", "fight-opp"],
+    "Force Démoniaque": ["move", "shoot", "fight", "fight-opp"],
     "Dompter le Pouvoir Démoniaque":["hero"],
     "Progression Implacable":["deploy"],
     "Bombardement de Suppression":["shoot"],
     "Parchemin de Pétrification":["hero","hero-opp"],
     "Calice de Ténèbres":["shoot"],
-    "Talisman d'Obsidienne":["shoot-opp","fight-opp"],
+    "Talisman d'Obsidienne":["shoot-opp", "fight", "fight-opp"],
     "Amulette de Haine Brûlante":["fight","fight-opp"],
-    "Impitoyable Conquérant":["hero"],
+    "Impitoyable Conquérant":["hero", "move", "shoot", "shoot-opp", "fight", "fight-opp"],
     "Trajectoire Calculée":["shoot"],
     "Bombardement de la Ruine":["shoot"],
     "Frappez les Gongs":["hero","hero-opp"]

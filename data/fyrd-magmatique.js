@@ -209,7 +209,7 @@
   "Halo de Flammes": ["fight", "fight-opp"],
   "Attiser le Feu": ["shoot"],
   "Pyrocréature": ["end", "end-opp"],
-  "Père de la Loge": ["shoot-opp", "fight-opp"],
+  "Père de la Loge": ["shoot-opp", "fight", "fight-opp"],
   "Sang Volcanique": ["end", "end-opp"],
   "Stigmates de Guerre": ["fight", "fight-opp"],
   "Éveiller les Runes": ["hero"],

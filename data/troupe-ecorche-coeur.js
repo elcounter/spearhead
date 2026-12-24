@@ -184,17 +184,17 @@
     ]
   },
   when: {
-    "Rites de Sang": ["hero"],
+    "Rites de Sang": ["hero", "move", "charge", "fight", "fight-opp"],
     "Illumination Meurtrière": ["hero"],
     "Bénédiction de Khaine": ["fight", "fight-opp"],
-    "Baignée dans le Sang": ["fight"],
-    "Poussée par la Vengeance": ["fight"],
+    "Baignée dans le Sang": ["fight", "fight-opp"],
+    "Poussée par la Vengeance": ["fight", "fight-opp"],
     "Flasque d'Ombrebrume": ["fight", "fight-opp"],
     "Oratrice Zélée": ["hero"],
     "Massacre Total": ["hero"],
     "Transmuté en Cristal": ["end"],
     "Cherchecœurs": ["shoot"],
     "Feu Maudit": ["hero"],
-    "Ferveur Frénétique": ["charge"]
+    "Ferveur Frénétique": ["charge", "fight"]
   }
 });

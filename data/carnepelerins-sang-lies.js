@@ -293,10 +293,7 @@
   "Resanguination": [
    "hero"
   ],
-  "L'Armure Écarlate": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "L'Armure Écarlate": ["shoot-opp", "fight", "fight-opp"],
   "Chasseur de Têtes": [
    "fight",
    "fight-opp"

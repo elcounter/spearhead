@@ -283,10 +283,7 @@
    "move",
    "charge"
   ],
-  "Défenseurs du Royaume": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Défenseurs du Royaume": ["shoot-opp", "fight", "fight-opp"],
   "Cape d'Ulgu": [
    "shoot-opp"
   ],
@@ -302,10 +299,7 @@
   "Transformation Démente": [
    "hero"
   ],
-  "Garde Royale": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Garde Royale": ["shoot-opp", "fight", "fight-opp"],
   "Bond du Prédateur": [
    "move",
    "charge"

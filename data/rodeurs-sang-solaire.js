@@ -330,21 +330,12 @@
   "Composition": [
    "deploy"
   ],
-  "Protecteurs Écailleux": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Protecteurs Écailleux": ["shoot-opp", "fight", "fight-opp", "end", "end-opp"],
   "Beuglement Sauvage": [
    "hero"
   ],
-  "Acolytes Solaires": [
-   "shoot-opp",
-   "fight-opp"
-  ],
-  "Cohortes Ordonnées": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Acolytes Solaires": ["shoot-opp", "fight", "fight-opp", "end", "end-opp"],
+  "Cohortes Ordonnées": ["shoot-opp", "fight", "fight-opp"],
   "Poison Stellaire": [
    "shoot",
    "shoot-opp"

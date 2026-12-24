@@ -50,5 +50,5 @@
       { c: "end", t: "Fin de N'importe Quel Tour", n: "Perfide Surineur", x: ["Annonce : Choisissez comme cible un HÉROS ennemi en mêlée avec cette unité.", "Effet : Jetez un D3. Sur 2+, infligez à la cible autant de dégâts mortels que le résultat du jet."] }
     ]}
   ]},
-  when: { "Vif comme Krèvzyeux": ["move", "charge"], "Force d'Enserklement": ["deploy"], "Krèveboom": ["shoot", "shoot-opp", "fight", "fight-opp"], "Ruzé Kom' un Grognecroc": ["fight", "fight-opp"], "Éclat de Krèvzyeux": ["fight", "fight-opp"], "Fragment de Fauchesoleil": ["move-opp"], "Perfide Surineur": ["end", "end-opp"], "Hurlement Hargneux": ["hero"], "M'en Charj', Boss": ["shoot-opp", "fight-opp"], "Débris Krèvbrûlé": ["fight", "fight-opp"], "Course Destructrice": ["move"] }
+  when: { "Vif comme Krèvzyeux": ["move", "charge"], "Force d'Enserklement": ["deploy"], "Krèveboom": ["shoot", "shoot-opp", "fight", "fight-opp"], "Ruzé Kom' un Grognecroc": ["fight", "fight-opp"], "Éclat de Krèvzyeux": ["fight", "fight-opp"], "Fragment de Fauchesoleil": ["move-opp"], "Perfide Surineur": ["end", "end-opp"], "Hurlement Hargneux": ["hero"], "M'en Charj', Boss": ["shoot-opp", "fight", "fight-opp"], "Débris Krèvbrûlé": ["fight", "fight-opp"], "Course Destructrice": ["move"] }
 });

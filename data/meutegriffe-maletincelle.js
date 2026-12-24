@@ -319,10 +319,7 @@
    "end",
    "end-opp"
   ],
-  "Manipulateur Habile": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Manipulateur Habile": ["shoot-opp", "fight", "fight-opp"],
   "Évasion": [
    "hero"
   ],

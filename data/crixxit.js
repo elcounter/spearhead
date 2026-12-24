@@ -263,8 +263,8 @@
   "Acrobaties Meurtrières": [
    "charge"
   ],
-  "Maître des Ombres": [],
-  "Juste une Ombre Quelconque": [],
+  "Maître des Ombres": ["fight", "fight-opp"],
+  "Juste une Ombre Quelconque": ["shoot-opp", "fight", "fight-opp"],
   "Le Piaillement qui Tue": [
    "fight",
    "fight-opp"
@@ -272,7 +272,7 @@
   "Attrapez-les, Vite-vite": [
    "hero"
   ],
-  "Tueurs de l'Ombre": [],
+  "Tueurs de l'Ombre": ["shoot-opp", "fight", "fight-opp"],
   "Rats-bombes": [
    "charge"
   ],

@@ -155,17 +155,17 @@
     ]
   },
   when: {
-    "Faveur des Plus Volages": ["move", "charge", "fight", "fight-opp", "end"],
+    "Faveur des Plus Volages": ["move", "shoot-opp", "charge", "fight", "fight-opp", "end", "end-opp"],
     "Apôtres de la Déchéance": ["fight", "fight-opp"],
     "Offensive Démoniaque": ["deploy"],
-    "Grâce Dévoyée": ["charge"],
-    "Hauts Courtisans": ["shoot-opp", "fight-opp"],
+    "Grâce Dévoyée": ["charge", "fight"],
+    "Hauts Courtisans": ["shoot-opp", "fight", "fight-opp"],
     "Excès de Violence": ["fight", "fight-opp"],
     "Éthermusc Irrésistible": ["move"],
-    "Triple Cour": [],
+    "Triple Cour": ["move", "shoot-opp", "charge", "fight", "fight-opp", "end", "end-opp"],
     "Pourvoyeur de Faveur": ["hero"],
     "Musc Soporifique": ["charge"],
-    "Vives et Agiles": ["charge"],
+    "Vives et Agiles": ["charge", "fight"],
     "Vitesse du Vif-Argent": ["move"]
   }
 });

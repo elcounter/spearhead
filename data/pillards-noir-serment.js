@@ -173,13 +173,13 @@
     "Serments Ténébreux": ["hero"],
     "Rage d'Arkhar": ["fight", "fight-opp"],
     "Envahisseurs Impavides": ["move"],
-    "Lame Assoiffée de Sang": ["fight"],
-    "Talisman d'Ombre Divine": ["shoot-opp", "fight-opp"],
+    "Lame Assoiffée de Sang": ["fight", "fight-opp"],
+    "Talisman d'Ombre Divine": ["shoot-opp", "fight", "fight-opp"],
     "Champion des Raids": ["charge"],
     "Horrible Ritualiste": ["hero"],
     "Serment de Suprématie": ["hero"],
     "Visions de Gloire": ["hero"],
     "Assaillants Véloces": ["shoot-opp"],
-    "Glorieux Trépas": ["fight-opp"]
+    "Glorieux Trépas": ["fight", "fight-opp"]
   }
 });

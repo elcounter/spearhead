@@ -246,10 +246,7 @@
    "fight",
    "fight-opp"
   ],
-  "Puissant Archéossien": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Puissant Archéossien": ["shoot-opp", "fight", "fight-opp"],
   "Lame Meurtrière": [
    "fight",
    "fight-opp"

@@ -204,16 +204,16 @@
     "Charge de l'Orage": ["charge"],
     "Frappez où c'est Nécessaire": ["move"],
     "Flamboiement de Gloire": ["fight", "fight-opp"],
-    "Parchemins Sacrés": ["shoot-opp", "fight-opp"],
-    "Serre de Morrda": ["fight"],
+    "Parchemins Sacrés": ["shoot-opp", "fight", "fight-opp"],
+    "Serre de Morrda": ["fight", "fight-opp"],
     "Breuvage de Vif-Argent": ["fight", "fight-opp"],
     "Pendentif du Néant": ["end"],
     "Prononcer la Sentence": ["fight", "fight-opp"],
     "Planifier l'Attaque": ["hero"],
-    "Sentir la Sorcellerie Impie": ["shoot-opp", "fight-opp"],
+    "Sentir la Sorcellerie Impie": ["shoot-opp", "fight", "fight-opp"],
     "Feux Purificateurs": ["hero"],
     "Tirailleurs": ["move"],
     "Hérauts de Vertu": ["charge"],
-    "Solides Défenseurs": ["hero"]
+    "Solides Défenseurs": ["end", "end-opp"]
   }
 });

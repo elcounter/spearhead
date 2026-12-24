@@ -51,5 +51,5 @@
       { c: "end", t: "Fin de N'importe Quel Tour", n: "Voleur d'Âmes", x: ["Effet : Si votre général est en mêlée, Soignez (D3) votre général."] }
     ]}
   ]},
-  when: { "Injonction Royale": ["fight", "fight-opp"], "La Lance d'Asphoren": ["charge", "charge-opp"], "Le Bouclier d'Ulchiss": ["move"], "Âmes Assermentées": ["hero"], "Amulette Scintillante": ["shoot-opp", "fight-opp"], "Charge Voltaïque": ["fight", "fight-opp"], "Voleur d'Âmes": ["end", "end-opp"], "Pillard Déterminé": ["hero"], "Cavalier des Mers": ["charge", "charge-opp"], "Décharge Biovoltaïque": ["charge", "charge-opp"], "Barrière Biovoltaïque": ["fight", "fight-opp"], "Tir en Mouvement": ["shoot"] }
+  when: { "Injonction Royale": ["fight", "fight-opp"], "La Lance d'Asphoren": ["charge", "charge-opp"], "Le Bouclier d'Ulchiss": ["move"], "Âmes Assermentées": ["hero"], "Amulette Scintillante": ["shoot-opp", "fight", "fight-opp"], "Charge Voltaïque": ["fight", "fight-opp"], "Voleur d'Âmes": ["end", "end-opp"], "Pillard Déterminé": ["hero"], "Cavalier des Mers": ["charge", "charge-opp"], "Décharge Biovoltaïque": ["charge", "charge-opp"], "Barrière Biovoltaïque": ["fight", "fight-opp"], "Tir en Mouvement": ["shoot"] }
 });

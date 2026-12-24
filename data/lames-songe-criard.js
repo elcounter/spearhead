@@ -285,11 +285,7 @@
   ]
  },
  "when": {
-  "Tentations de Slaanesh": [
-   "start",
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Tentations de Slaanesh": ["start", "shoot", "shoot-opp", "fight", "fight-opp"],
   "Vitesse Incomparable": [
    "fight",
    "fight-opp"

@@ -55,5 +55,5 @@
       { c: "fight", t: "Passif", n: "Marque de Slaanesh", x: ["Effet : Votre général a Frappe en Premier."] }
     ]}
   ]},
-  when: { "Œil des Dieux": ["end", "end-opp"], "La Bannière d'Effroi": ["start"], "Conquérants Féroces": ["end", "end-opp"], "Marque de Khorne": ["fight", "fight-opp"], "Marque de Tzeentch": ["move"], "Marque de Nurgle": ["fight-opp"], "Marque de Slaanesh": ["fight", "fight-opp"], "Favori du Panthéon": ["hero"], "Champion à Volonté de Fer": ["fight", "fight-opp"], "Mort Rapide": ["charge"], "Porteurs de Désolation": ["fight", "fight-opp"], "Charge Empaleuse": ["fight", "fight-opp"] }
+  when: { "Œil des Dieux": ["end", "end-opp"], "La Bannière d'Effroi": ["start"], "Conquérants Féroces": ["end", "end-opp"], "Marque de Khorne": ["fight", "fight-opp"], "Marque de Tzeentch": ["move"], "Marque de Nurgle": ["fight", "fight-opp"], "Marque de Slaanesh": ["fight", "fight-opp"], "Favori du Panthéon": ["hero"], "Champion à Volonté de Fer": ["fight", "fight-opp"], "Mort Rapide": ["charge"], "Porteurs de Désolation": ["fight", "fight-opp"], "Charge Empaleuse": ["fight", "fight-opp"] }
 });

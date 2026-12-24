@@ -54,5 +54,5 @@
       { c: "defense", t: "Passif", n: "Largage d'Urgence", x: ["Effet : Soustrayez 1 aux dégâts infligés à cette unité quand elle utilise une aptitude de REPLI."] }
     ]}
   ]},
-  when: { "Canonnière d'Escorte": ["shoot-opp", "fight-opp"], "Relocalisation Rapide": ["move"], "Courant d'Hélice Descendant": ["charge-opp"], "Capsule d'Injection de Carburant d'Urgence": ["fight", "fight-opp"], "Prospecteur et Pionnier": ["end", "end-opp"], "Mini-bombes au Célestium": ["fight", "fight-opp"], "Largage d'Urgence": ["move"], "Talent de Maître-endrinieur": ["hero"], "Munitions Incapacitantes": ["shoot", "shoot-opp"], "Canonnière en État d'Alerte": ["fight", "fight-opp"], "Aéronautes Autonomes": ["move-opp"] }
+  when: { "Canonnière d'Escorte": ["shoot-opp", "fight", "fight-opp"], "Relocalisation Rapide": ["move"], "Courant d'Hélice Descendant": ["charge-opp"], "Capsule d'Injection de Carburant d'Urgence": ["fight", "fight-opp"], "Prospecteur et Pionnier": ["end", "end-opp"], "Mini-bombes au Célestium": ["fight", "fight-opp"], "Largage d'Urgence": ["move"], "Talent de Maître-endrinieur": ["hero"], "Munitions Incapacitantes": ["shoot", "shoot-opp"], "Canonnière en État d'Alerte": ["fight", "fight-opp"], "Aéronautes Autonomes": ["move-opp"] }
 });

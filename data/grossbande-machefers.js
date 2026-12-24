@@ -37,5 +37,5 @@
       { c: "charge", t: "Passif", n: "Méga Bossesque", x: ["Effet : Si cette unité a chargé à ce tour, pour le restant du tour, ajoutez 1 aux jets de charge pour les unités amies tant qu'elles sont entièrement à 12\" d'elle."] }
     ]}
   ]},
-  when: { "On y va !": ["move"], "Puissants Destructeurs": ["hero", "hero-opp"], "Catastrophe Naturelle": ["charge"], "Bagarre en Bonne et Due Forme": ["hero", "hero-opp"], "Pierre à Aiguiser d'Ambrivoire": ["fight", "fight-opp"], "Crânes-Trophées": ["end"], "Armure de Gork": ["shoot-opp", "fight-opp"], "Méga Bossesque": ["charge"], "Au Kontakt !": ["hero"], "Rage Débridée": ["fight", "fight-opp"], "Koups d'Boukliers": ["fight", "fight-opp"], "Tu Cherches la Bagar' ?": ["end", "end-opp"] }
+  when: { "On y va !": ["move"], "Puissants Destructeurs": ["hero", "hero-opp"], "Catastrophe Naturelle": ["charge", "fight"], "Bagarre en Bonne et Due Forme": ["hero", "hero-opp"], "Pierre à Aiguiser d'Ambrivoire": ["fight", "fight-opp"], "Crânes-Trophées": ["end", "end-opp"], "Armure de Gork": ["shoot-opp", "fight", "fight-opp"], "Méga Bossesque": ["charge"], "Au Kontakt !": ["hero"], "Rage Débridée": ["fight", "fight-opp"], "Koups d'Boukliers": ["fight", "fight-opp"], "Tu Cherches la Bagar' ?": ["end", "end-opp"] }
 });

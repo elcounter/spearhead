@@ -289,10 +289,7 @@
   "Privilège de Fécondité": [
    "hero"
   ],
-  "Infestés de Merveilles": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Infestés de Merveilles": ["shoot-opp", "fight", "fight-opp"],
   "Invocateur de Portepestes": [
    "end",
    "end-opp"

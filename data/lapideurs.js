@@ -182,9 +182,7 @@
    "fight",
    "fight-opp"
   ],
-  "Avides et Chapardeurs": [
-   "end"
-  ],
+  "Avides et Chapardeurs": ["end", "end-opp"],
   "Tête Dure": [
    "fight",
    "fight-opp"

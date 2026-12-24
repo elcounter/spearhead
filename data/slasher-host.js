@@ -179,15 +179,15 @@
  },
  "when": {
   "Wave of Terror": ["charge", "charge-opp"],
-  "Ethereal": ["shoot-opp", "fight-opp"],
+  "Ethereal": ["shoot-opp", "fight", "fight-opp"],
   "Death Stalkers": ["start"],
   "Chorus of Terror": ["fight", "fight-opp"],
   "Soulfire Ring": ["end", "end-opp"],
-  "Cloaked in Shadow": ["shoot-opp", "fight-opp"],
+  "Cloaked in Shadow": ["shoot-opp", "fight", "fight-opp"],
   "Beacon of Nagashizzar": ["hero"],
   "Shadow's Edge": ["fight", "fight-opp"],
   "Discorporate": ["hero"],
-  "Drawn to War": ["shoot-opp", "fight-opp"],
+  "Drawn to War": ["shoot-opp", "fight", "fight-opp"],
   "Reaped Like Corn": ["fight", "fight-opp"],
   "Chilling Horde": ["fight", "fight-opp"]
  }

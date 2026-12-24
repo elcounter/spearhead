@@ -58,5 +58,5 @@
       { c: "hero", t: "Une Fois par Bataille, Votre Phase des Héros", n: "N'abandonnez Aucun Duardin", x: ["Annonce : Choisissez une unité de Compagnie d'Arkanautes amie entièrement à 12\" de votre général et jetez un dé pour chaque figurine tuée de cette unité.", "Effet : Pour chaque 4+, vous pouvez ramener 1 figurine tuée dans cette unité."] }
     ]}
   ]},
-  when: { "Écumer les Cieux": ["move"], "Navire d'Assaut": ["move"], "Désengagement": ["move"], "Armure de Maître": ["shoot-opp", "fight-opp"], "Flasque de Gorogna Millésimé": ["hero", "hero-opp"], "Sans Risque, pas de Récompense": ["charge"], "N'abandonnez Aucun Duardin": ["hero"], "Prenez Toujours Votre Dû": ["hero"], "Cherche-gloire": ["shoot", "fight", "fight-opp"], "Charges à Retardement": ["end", "end-opp"], "Stigmates de Guerre": ["shoot"], "Râteliers à Bombes": ["move"] }
+  when: { "Écumer les Cieux": ["move"], "Navire d'Assaut": ["move"], "Désengagement": ["move"], "Armure de Maître": ["shoot-opp", "fight", "fight-opp"], "Flasque de Gorogna Millésimé": ["hero", "hero-opp"], "Sans Risque, pas de Récompense": ["charge"], "N'abandonnez Aucun Duardin": ["hero"], "Prenez Toujours Votre Dû": ["hero"], "Cherche-gloire": ["shoot", "fight", "fight-opp"], "Charges à Retardement": ["end", "end-opp"], "Stigmates de Guerre": ["shoot"], "Râteliers à Bombes": ["move"] }
 });

@@ -271,19 +271,14 @@
   "Raccommoder les Amalgames": [
    "hero"
   ],
-  "Filon de Saturation": [
-   "fight-opp"
-  ],
+  "Filon de Saturation": ["fight", "fight-opp"],
   "Heaume de Tyrannie": [
    "end"
   ],
   "Créations Affinées": [
    "hero"
   ],
-  "Serment de Protection": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Serment de Protection": ["shoot-opp", "fight", "fight-opp"],
   "Changement d'Aspect": [
    "fight",
    "fight-opp"

@@ -35,6 +35,6 @@
         { c: "fight", t: "Passif", n: "Férocement Territorial", x: ["Effet : Ajoutez 1 aux jets de touche pour les attaques faites par votre général qui ciblent une unité ennemie qui conteste un objectif que vous ne contrôlez pas."] }
       ]}
     ]},
-    when: { "Foule-taureau": [], "Beuglement Fracassant": ["fight", "fight-opp"], "Attrapez ces Pierres et Jetez-les !": ["hero"], "Mâche-ennemis": ["fight", "fight-opp"], "Charge Tremble-terre": ["charge", "charge-opp"], "Monstrueusement Robuste": [], "Gros Sac en Rab": ["fight", "fight-opp"], "Grands Dadais": ["charge"], "Férocement Territorial": ["shoot", "fight", "fight-opp"], "Besace Bien Remplie": ["fight", "fight-opp"], "Chute": ["shoot", "shoot-opp", "fight", "fight-opp"] }
+    when: { "Foule-taureau": [], "Beuglement Fracassant": ["fight", "fight-opp"], "Attrapez ces Pierres et Jetez-les !": ["hero"], "Mâche-ennemis": ["fight", "fight-opp"], "Charge Tremble-terre": ["charge", "charge-opp"], "Monstrueusement Robuste": ["shoot-opp", "fight", "fight-opp"], "Gros Sac en Rab": ["fight", "fight-opp"], "Grands Dadais": ["charge"], "Férocement Territorial": ["shoot", "fight", "fight-opp"], "Besace Bien Remplie": ["fight", "fight-opp"], "Chute": ["shoot", "shoot-opp", "fight", "fight-opp"] }
   });
 })();

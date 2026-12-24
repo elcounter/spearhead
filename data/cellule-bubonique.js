@@ -281,10 +281,7 @@
   "Cycle de Corruption": [
    "start"
   ],
-  "Nuée de Nuisibles": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Nuée de Nuisibles": ["shoot-opp", "fight", "fight-opp"],
   "Peste Souffreteuse": [
    "end",
    "end-opp"
@@ -302,14 +299,8 @@
   "Sol Putréfié": [
    "hero-opp"
   ],
-  "Vitalité Contre-nature": [
-   "shoot-opp",
-   "fight-opp"
-  ],
-  "Suppuration Sous-cutanée": [
-   "shoot-opp",
-   "fight-opp"
-  ],
+  "Vitalité Contre-nature": ["shoot-opp", "fight", "fight-opp"],
+  "Suppuration Sous-cutanée": ["shoot-opp", "fight", "fight-opp"],
   "Émanation Gazeuse": [
    "fight",
    "fight-opp"
